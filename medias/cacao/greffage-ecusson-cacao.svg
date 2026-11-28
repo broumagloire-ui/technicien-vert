@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1020" role="img" aria-label="Greffage en écusson du cacaoyer en six étapes : baguette, incision en U, prélèvement de l'écusson, insertion, ligature, puis retrait de la ligature et recépage sous les cotylédons">
+  <style>
+    .titre { font: bold 19px sans-serif; fill: #2f6b3a; }
+    .t { font: 16px sans-serif; fill: #1d271e; }
+    .s { font: italic 15px sans-serif; fill: #5a6556; }
+    .cadre { fill: none; stroke: #dad7c8; stroke-width: 2; }
+    .tige { fill: #9cbf6e; stroke: #4f6b2a; stroke-width: 2.5; }
+    .sol { fill: #3a3a3a; }
+    .incision { stroke: #7a2e1a; stroke-width: 3; fill: none; }
+    .bois { fill: #f2e6c4; stroke: #7a6a3a; stroke-width: 1.5; }
+    .ecusson { fill: #b9d48f; stroke: #4f6b2a; stroke-width: 2; }
+    .oeil { fill: #8a5a10; }
+    .trait { stroke: #5a6556; stroke-width: 1.5; fill: none; }
+    .cotyl { stroke: #6b4f1d; stroke-width: 3; fill: none; }
+    .bande { stroke: #e0e8ee; stroke-width: 9; stroke-linecap: round; }
+    .bandebord { stroke: #7f8c99; stroke-width: 11; stroke-linecap: round; }
+    .coupe { stroke: #c0392b; stroke-width: 3; stroke-dasharray: 7 4; }
+  </style>
+  <rect width="640" height="1020" fill="#ffffff"/>
+  <rect class="cadre" x="8" y="8" width="306" height="328" rx="12"/>
+  <rect class="cadre" x="326" y="8" width="306" height="328" rx="12"/>
+  <rect class="cadre" x="8" y="346" width="306" height="328" rx="12"/>
+  <rect class="cadre" x="326" y="346" width="306" height="328" rx="12"/>
+  <rect class="cadre" x="8" y="684" width="306" height="328" rx="12"/>
+  <rect class="cadre" x="326" y="684" width="306" height="328" rx="12"/>
+
+  <!-- 1. Baguette -->
+  <text class="titre" x="22" y="38">① Choisir la baguette</text>
+  <path d="M30,130 L290,118 L290,132 L30,146 Z" fill="#6f8a3a" stroke="#3f5a1a" stroke-width="2"/>
+  <path d="M30,140 L290,127 L290,132 L30,146 Z" fill="#a7cf74"/>
+  <g stroke="#4f6b2a" stroke-width="4" stroke-linecap="round">
+    <line x1="90" y1="137" x2="98" y2="152"/><line x1="170" y1="133" x2="178" y2="148"/><line x1="250" y1="129" x2="258" y2="144"/>
+  </g>
+  <g class="oeil"><circle cx="92" cy="128" r="4"/><circle cx="172" cy="124" r="4"/><circle cx="252" cy="120" r="4"/></g>
+  <path class="trait" d="M176,150 L190,190"/>
+  <text class="t" x="120" y="206">pétioles coupés à 1 cm</text>
+  <path class="trait" d="M250,116 L262,80"/>
+  <text class="t" x="170" y="72">bourgeon au-dessus</text>
+  <text class="t" x="22" y="246">Rameau jeune, semi-aoûté :</text>
+  <text class="t" x="22" y="268">dessus déjà foncé, dessous</text>
+  <text class="t" x="22" y="290">encore vert. Greffer au début</text>
+  <text class="t" x="22" y="312">des pluies.</text>
+
+  <!-- 2. Incision en U -->
+  <text class="titre" x="340" y="38">② Inciser en U</text>
+  <rect class="sol" x="372" y="262" width="96" height="58" rx="6"/>
+  <rect class="tige" x="404" y="60" width="32" height="210" rx="8"/>
+  <path class="cotyl" d="M404,100 L394,94 M436,100 L446,94"/>
+  <rect class="bois" x="413" y="166" width="14" height="70"/>
+  <path class="incision" d="M413,166 L413,236 M427,166 L427,236 M413,236 L427,236"/>
+  <path d="M413,236 L427,236 L432,206 L408,206 Z" fill="#9cbf6e" stroke="#4f6b2a" stroke-width="2"/>
+  <path class="trait" d="M448,96 L478,84"/>
+  <text class="t" x="482" y="78">traces des</text>
+  <text class="t" x="482" y="98">cotylédons</text>
+  <path class="trait" d="M430,180 L478,156"/>
+  <text class="t" x="482" y="146">2 traits</text>
+  <text class="t" x="482" y="166">verticaux,</text>
+  <text class="t" x="482" y="186">puis la base</text>
+  <path class="trait" d="M434,214 L478,226"/>
+  <text class="t" x="482" y="222">languette</text>
+  <text class="t" x="482" y="242">soulevée</text>
+  <text class="s" x="482" y="282">porte-greffe</text>
+  <text class="s" x="482" y="302">de ~6 mois,</text>
+  <text class="s" x="482" y="322">1 cm au collet</text>
+
+  <!-- 3. Écusson -->
+  <text class="titre" x="22" y="376">③ Prélever l'écusson</text>
+  <path d="M40,470 L280,458 L280,488 L40,500 Z" fill="#7f9c46" stroke="#3f5a1a" stroke-width="2"/>
+  <rect class="ecusson" x="138" y="455" width="40" height="44" transform="rotate(-3 158 477)"/>
+  <circle class="oeil" cx="158" cy="468" r="4"/>
+  <line x1="158" y1="480" x2="164" y2="494" stroke="#4f6b2a" stroke-width="4" stroke-linecap="round"/>
+  <path class="trait" d="M180,462 L220,420"/>
+  <text class="t" x="196" y="412">rectangle autour</text>
+  <text class="t" x="196" y="432">du pétiole</text>
+  <text class="t" x="22" y="560">Inciser les 2 côtés, puis le haut</text>
+  <text class="t" x="22" y="582">et le bas ; détacher l'écorce</text>
+  <text class="t" x="22" y="604">sans abîmer le bourgeon.</text>
+  <text class="t" x="22" y="636">Même largeur que le U.</text>
+
+  <!-- 4. Insertion -->
+  <text class="titre" x="340" y="376">④ Glisser, rabattre</text>
+  <rect class="sol" x="372" y="600" width="96" height="58" rx="6"/>
+  <rect class="tige" x="404" y="398" width="32" height="210" rx="8"/>
+  <path class="cotyl" d="M404,438 L394,432 M436,438 L446,432"/>
+  <rect class="ecusson" x="413" y="504" width="14" height="68"/>
+  <circle class="oeil" cx="420" cy="526" r="3.5"/>
+  <path d="M413,504 L427,504 L427,548 L413,548 Z" fill="#9cbf6e" stroke="#4f6b2a" stroke-width="2" opacity="0.75"/>
+  <path class="trait" d="M428,526 L478,512"/>
+  <text class="t" x="482" y="508">bourgeon</text>
+  <text class="t" x="482" y="528">vers le haut</text>
+  <path class="trait" d="M428,540 L478,566"/>
+  <text class="t" x="482" y="566">languette</text>
+  <text class="t" x="482" y="586">rabattue</text>
+  <text class="s" x="482" y="622">contacts parfaits,</text>
+  <text class="s" x="482" y="642">sans toucher</text>
+  <text class="s" x="482" y="662">les plaies</text>
+
+  <!-- 5. Ligature -->
+  <text class="titre" x="22" y="714">⑤ Ligaturer</text>
+  <rect class="sol" x="54" y="938" width="96" height="58" rx="6"/>
+  <rect class="tige" x="86" y="736" width="32" height="210" rx="8"/>
+  <path class="cotyl" d="M86,776 L76,770 M118,776 L128,770"/>
+  <g>
+    <line class="bandebord" x1="82" y1="834" x2="122" y2="842"/><line class="bande" x1="82" y1="834" x2="122" y2="842"/>
+    <line class="bandebord" x1="82" y1="852" x2="122" y2="860"/><line class="bande" x1="82" y1="852" x2="122" y2="860"/>
+    <line class="bandebord" x1="82" y1="870" x2="122" y2="878"/><line class="bande" x1="82" y1="870" x2="122" y2="878"/>
+    <line class="bandebord" x1="82" y1="888" x2="122" y2="896"/><line class="bande" x1="82" y1="888" x2="122" y2="896"/>
+    <line class="bandebord" x1="82" y1="906" x2="122" y2="914"/><line class="bande" x1="82" y1="906" x2="122" y2="914"/>
+  </g>
+  <rect x="140" y="790" width="54" height="30" rx="4" fill="#fff4d6" stroke="#9a6b12" stroke-width="2"/>
+  <line x1="118" y1="800" x2="140" y2="804" stroke="#9a6b12" stroke-width="1.5"/>
+  <text class="s" x="146" y="810">clone</text>
+  <text class="t" x="164" y="862">bandelette de 2 cm,</text>
+  <text class="t" x="164" y="884">de haut en bas</text>
+  <text class="t" x="164" y="906">puis de bas en haut</text>
+  <text class="t" x="164" y="928">(spires qui se</text>
+  <text class="t" x="164" y="950">recouvrent)</text>
+  <text class="s" x="164" y="982">étiquette :</text>
+  <text class="s" x="164" y="1002">clone et date</text>
+
+  <!-- 6. Retrait, recépage -->
+  <text class="titre" x="340" y="714">⑥ Délier, recéper</text>
+  <rect class="sol" x="372" y="938" width="96" height="58" rx="6"/>
+  <rect class="tige" x="404" y="820" width="32" height="126" rx="8"/>
+  <path d="M404,828 L436,812 L436,820 L404,836 Z" fill="#c9a86a" stroke="#6b4f1d" stroke-width="1.5"/>
+  <rect x="404" y="740" width="32" height="70" rx="8" fill="none" stroke="#9cbf6e" stroke-width="2" stroke-dasharray="6 4"/>
+  <path class="cotyl" d="M404,778 L394,772 M436,778 L446,772" opacity="0.5"/>
+  <line class="coupe" x1="392" y1="830" x2="448" y2="814"/>
+  <rect class="ecusson" x="413" y="866" width="14" height="40"/>
+  <path d="M420,866 C412,850 416,838 426,830" stroke="#5f8f3a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="430" cy="828" rx="10" ry="5" fill="#9cc56a"/>
+  <text class="t" x="466" y="756">2-3 semaines :</text>
+  <text class="t" x="466" y="778">enlever la bande,</text>
+  <text class="t" x="466" y="800">couper la languette</text>
+  <text class="t" x="466" y="842">2 mois : recéper</text>
+  <text class="t" x="466" y="864">en biseau sous les</text>
+  <text class="t" x="466" y="886">cotylédons, mastic</text>
+  <text class="t" x="466" y="922">le bourgeon de</text>
+  <text class="t" x="466" y="944">l'écusson démarre</text>
+  <text class="s" x="466" y="978">surveiller les</text>
+  <text class="s" x="466" y="998">rejets du porte-greffe</text>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 780" role="img" aria-label="Les grands types de cabosses : Criollo, Angoleta, Cundeamor, Amelonado, Calabacillo, et la couleur des cotylédons selon le groupe">
+  <style>
+    .nom { font: bold 20px sans-serif; fill: #1d271e; text-anchor: middle; }
+    .t { font: 15.5px sans-serif; fill: #1d271e; text-anchor: middle; }
+    .s { font: italic 15px sans-serif; fill: #5a6556; text-anchor: middle; }
+    .cadre { fill: none; stroke: #dad7c8; stroke-width: 2; }
+    .mure { fill: #e7b53b; stroke: #9a6b12; stroke-width: 2.5; }
+    .rouge { fill: #b8463c; stroke: #7a2420; stroke-width: 2.5; }
+    .profond { stroke: #7a5410; stroke-width: 3; fill: none; }
+    .profondr { stroke: #6a1c18; stroke-width: 3; fill: none; }
+    .leger { stroke: #b08a2c; stroke-width: 1.3; fill: none; }
+    .verrue { fill: #a8781c; }
+    .verruer { fill: #7a2420; }
+    .ped { fill: #6b5a2a; }
+  </style>
+  <rect width="640" height="780" fill="#ffffff"/>
+  <rect class="cadre" x="6" y="6" width="204" height="380" rx="12"/>
+  <rect class="cadre" x="218" y="6" width="204" height="380" rx="12"/>
+  <rect class="cadre" x="430" y="6" width="204" height="380" rx="12"/>
+  <rect class="cadre" x="6" y="394" width="204" height="380" rx="12"/>
+  <rect class="cadre" x="218" y="394" width="204" height="380" rx="12"/>
+  <rect class="cadre" x="430" y="394" width="204" height="380" rx="12"/>
+
+  <!-- Criollo -->
+  <g transform="translate(108,165)">
+    <rect class="ped" x="-5" y="-128" width="10" height="24" rx="3"/>
+    <path class="rouge" d="M0,-106 C30,-101 46,-60 46,-10 C46,40 30,80 5,116 C1,122 -4,120 -8,114 C-34,80 -46,40 -46,-10 C-46,-60 -30,-101 0,-106 Z"/>
+    <path class="profondr" d="M0,-104 C2,-40 3,40 0,116 M-24,-96 C-34,-40 -30,40 -6,112 M24,-96 C34,-40 30,40 6,112"/>
+    <g class="verruer"><circle cx="-12" cy="-50" r="3"/><circle cx="12" cy="-20" r="3"/><circle cx="-14" cy="20" r="3"/><circle cx="14" cy="50" r="3"/><circle cx="-36" cy="-10" r="3"/><circle cx="36" cy="10" r="3"/><circle cx="-10" cy="70" r="3"/></g>
+  </g>
+  <text class="nom" x="108" y="315">Criollo</text>
+  <text class="t" x="108" y="338">allongée et pointue,</text>
+  <text class="t" x="108" y="357">sillons profonds, rugueuse</text>
+  <text class="t" x="108" y="376">rouge ou verte jeune</text>
+
+  <!-- Angoleta -->
+  <g transform="translate(320,160)">
+    <rect class="ped" x="-5" y="-112" width="10" height="24" rx="3"/>
+    <path class="mure" d="M-44,-90 C-20,-96 20,-96 44,-90 C58,-62 60,0 50,42 C40,76 16,100 0,114 C-16,100 -40,76 -50,42 C-60,0 -58,-62 -44,-90 Z"/>
+    <path class="profond" d="M0,-94 C2,-30 2,40 0,112 M-26,-92 C-38,-30 -32,40 -8,108 M26,-92 C38,-30 32,40 8,108"/>
+    <g class="verrue"><circle cx="-13" cy="-60" r="3.2"/><circle cx="13" cy="-30" r="3.2"/><circle cx="-14" cy="5" r="3.2"/><circle cx="14" cy="40" r="3.2"/><circle cx="-40" cy="-20" r="3.2"/><circle cx="40" cy="0" r="3.2"/><circle cx="-12" cy="70" r="3.2"/><circle cx="12" cy="-75" r="3.2"/></g>
+  </g>
+  <text class="nom" x="320" y="315">Angoleta</text>
+  <text class="t" x="320" y="338">épaules carrées, pas de col,</text>
+  <text class="t" x="320" y="357">sillons profonds, verrues,</text>
+  <text class="t" x="320" y="376">pointe nette</text>
+
+  <!-- Cundeamor -->
+  <g transform="translate(532,160)">
+    <rect class="ped" x="-5" y="-122" width="10" height="24" rx="3"/>
+    <path class="mure" d="M0,-100 C14,-100 20,-82 26,-62 C50,-32 58,18 48,54 C38,84 18,100 8,116 C3,123 -4,118 -8,110 C-30,92 -50,60 -52,20 C-54,-26 -36,-56 -24,-66 C-18,-84 -12,-100 0,-100 Z"/>
+    <path class="profond" d="M0,-98 C4,-40 8,40 6,114 M-14,-90 C-40,-30 -36,40 -6,106 M14,-90 C40,-30 34,40 10,108"/>
+    <g class="verrue"><circle cx="-18" cy="-20" r="3.2"/><circle cx="20" cy="0" r="3.2"/><circle cx="-6" cy="30" r="3.2"/><circle cx="24" cy="50" r="3.2"/><circle cx="-34" cy="30" r="3.2"/><circle cx="-10" cy="80" r="3.2"/><circle cx="6" cy="-60" r="3.2"/></g>
+  </g>
+  <text class="nom" x="532" y="315">Cundeamor</text>
+  <text class="t" x="532" y="338">col étranglé (bouteille),</text>
+  <text class="t" x="532" y="357">rugueuse, sillons profonds,</text>
+  <text class="t" x="532" y="376">pointe souvent recourbée</text>
+
+  <!-- Amelonado -->
+  <g transform="translate(108,548)">
+    <rect class="ped" x="-5" y="-118" width="10" height="24" rx="3"/>
+    <path class="mure" d="M0,-96 C44,-93 62,-40 60,10 C58,60 36,96 0,99 C-36,96 -58,60 -60,10 C-62,-40 -44,-93 0,-96 Z"/>
+    <path class="leger" d="M0,-95 C3,-30 3,40 0,98 M-30,-86 C-46,-30 -44,40 -18,94 M30,-86 C46,-30 44,40 18,94"/>
+  </g>
+  <text class="nom" x="108" y="703">Amelonado</text>
+  <text class="t" x="108" y="726">en forme de melon, lisse,</text>
+  <text class="t" x="108" y="745">sillons peu marqués,</text>
+  <text class="t" x="108" y="764">bout arrondi</text>
+
+  <!-- Calabacillo -->
+  <g transform="translate(320,560)">
+    <rect class="ped" x="-5" y="-86" width="10" height="24" rx="3"/>
+    <ellipse class="mure" cx="0" cy="0" rx="54" ry="64"/>
+    <path class="leger" d="M0,-63 C3,-20 3,20 0,63 M-28,-56 C-40,-20 -38,20 -24,56 M28,-56 C40,-20 38,20 24,56"/>
+  </g>
+  <text class="nom" x="320" y="703">Calabacillo</text>
+  <text class="t" x="320" y="726">petite, presque ronde,</text>
+  <text class="t" x="320" y="745">très lisse, coque dure,</text>
+  <text class="t" x="320" y="764">fèves plates</text>
+
+  <!-- Cotylédons -->
+  <text class="nom" x="532" y="430">Couper une fève</text>
+  <g transform="translate(470,500)">
+    <ellipse cx="0" cy="0" rx="26" ry="36" fill="#f4ede0" stroke="#8a6a45" stroke-width="2.5"/>
+    <path d="M0,-34 C-6,-10 -6,10 0,34" stroke="#c9bba3" stroke-width="2" fill="none"/>
+  </g>
+  <text class="t" x="560" y="496">blanc ou rose</text>
+  <text class="s" x="560" y="516">Criollo</text>
+  <g transform="translate(470,590)">
+    <ellipse cx="0" cy="0" rx="26" ry="36" fill="#6b2a5e" stroke="#8a6a45" stroke-width="2.5"/>
+    <path d="M0,-34 C-6,-10 -6,10 0,34" stroke="#4a1a40" stroke-width="2" fill="none"/>
+  </g>
+  <text class="t" x="560" y="586">violet foncé</text>
+  <text class="s" x="560" y="606">Forastero</text>
+  <g transform="translate(470,680)">
+    <ellipse cx="0" cy="0" rx="26" ry="36" fill="#a7709a" stroke="#8a6a45" stroke-width="2.5"/>
+    <path d="M0,-34 C-6,-10 -6,10 0,34" stroke="#7a4a70" stroke-width="2" fill="none"/>
+  </g>
+  <text class="t" x="560" y="676">du clair au violet</text>
+  <text class="s" x="560" y="696">Trinitario, hybrides</text>
+  <text class="s" x="532" y="756">varie d'un arbre à l'autre</text>
+</svg>

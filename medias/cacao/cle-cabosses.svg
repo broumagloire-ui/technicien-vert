@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" role="img" aria-label="Clé simple pour reconnaître les types de cabosses : surface et sillons, puis base ou forme, puis couleur des cotylédons">
+  <style>
+    .q { fill: #eef5e9; stroke: #2f6b3a; stroke-width: 2.5; }
+    .r { fill: #fff4d6; stroke: #9a6b12; stroke-width: 2.5; }
+    .n { fill: #f4f1ea; stroke: #8a8577; stroke-width: 2; }
+    .tq { font: bold 18px sans-serif; fill: #1d271e; text-anchor: middle; }
+    .t { font: 16px sans-serif; fill: #1d271e; text-anchor: middle; }
+    .tr { font: bold 20px sans-serif; fill: #7a4a08; text-anchor: middle; }
+    .tg { font: 15.5px sans-serif; fill: #1d271e; }
+    .fl { stroke: #5a6556; stroke-width: 2; fill: none; marker-end: url(#pointe); }
+    .lab { font: italic 15.5px sans-serif; fill: #2f6b3a; text-anchor: middle; }
+  </style>
+  <defs>
+    <marker id="pointe" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#5a6556"/>
+    </marker>
+  </defs>
+  <rect width="640" height="720" fill="#ffffff"/>
+
+  <rect class="q" x="140" y="14" width="360" height="66" rx="12"/>
+  <text class="tq" x="320" y="42">① Cabosse mûre : la surface</text>
+  <text class="t" x="320" y="66">et les sillons ?</text>
+
+  <path class="fl" d="M250,80 L170,140"/>
+  <path class="fl" d="M390,80 L470,140"/>
+  <text class="lab" x="122" y="100">rugueuse,</text>
+  <text class="lab" x="122" y="120">sillons profonds</text>
+  <text class="lab" x="530" y="100">lisse, sillons</text>
+  <text class="lab" x="530" y="120">peu marqués</text>
+
+  <rect class="q" x="20" y="142" width="290" height="66" rx="12"/>
+  <text class="tq" x="165" y="170">② La base, côté pédoncule ?</text>
+  <text class="t" x="165" y="194">(regarder les « épaules »)</text>
+  <rect class="q" x="330" y="142" width="290" height="66" rx="12"/>
+  <text class="tq" x="475" y="170">② La forme générale ?</text>
+  <text class="t" x="475" y="194">(longueur et bout)</text>
+
+  <path class="fl" d="M110,208 L92,256"/>
+  <path class="fl" d="M220,208 L240,256"/>
+  <path class="fl" d="M420,208 L400,256"/>
+  <path class="fl" d="M530,208 L550,256"/>
+
+  <rect class="r" x="16" y="260" width="146" height="70" rx="12"/>
+  <text class="tr" x="89" y="290">Cundeamor</text>
+  <text class="t" x="89" y="316">col étranglé</text>
+  <rect class="r" x="170" y="260" width="146" height="70" rx="12"/>
+  <text class="tr" x="243" y="290">Angoleta</text>
+  <text class="t" x="243" y="316">épaules carrées</text>
+  <rect class="r" x="324" y="260" width="146" height="70" rx="12"/>
+  <text class="tr" x="397" y="290">Amelonado</text>
+  <text class="t" x="397" y="316">bout arrondi</text>
+  <rect class="r" x="478" y="260" width="146" height="70" rx="12"/>
+  <text class="tr" x="551" y="290">Calabacillo</text>
+  <text class="t" x="551" y="316">presque ronde</text>
+
+  <path class="fl" d="M320,340 L320,372"/>
+  <rect class="q" x="60" y="374" width="520" height="140" rx="12"/>
+  <text class="tq" x="320" y="402">③ Pour confirmer : couper quelques fèves</text>
+  <text class="tg" x="84" y="434">• cotylédons blancs ou rose pâle, cabosse allongée</text>
+  <text class="tg" x="98" y="454">et pointue, souvent rouge jeune → type Criollo ;</text>
+  <text class="tg" x="84" y="480">• violet foncé → Forastero (Amelonado, Haut-Amazonien) ;</text>
+  <text class="tg" x="84" y="504">• mélange de clair et de violet → Trinitario ou hybride.</text>
+
+  <rect class="n" x="20" y="532" width="600" height="174" rx="12"/>
+  <text class="tq" x="320" y="560">Attention : un hybride ne se reconnaît pas à l'œil</text>
+  <text class="tg" x="40" y="590">Les plants issus de semences hybrides ne sont pas identiques</text>
+  <text class="tg" x="40" y="612">entre eux : sur une même parcelle, on voit des cabosses de</text>
+  <text class="tg" x="40" y="634">formes et de couleurs variées. La clé indique le type d'arbre,</text>
+  <text class="tg" x="40" y="656">pas la variété. Seule l'origine prouve qu'un plant est amélioré :</text>
+  <text class="tg" x="40" y="678">semences du CNRA, sachets datés, bon du Conseil du Café-Cacao.</text>
+</svg>

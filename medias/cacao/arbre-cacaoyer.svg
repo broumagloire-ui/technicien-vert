@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" role="img" aria-label="Schéma d'un cacaoyer adulte bien formé : pivot, racines latérales, collet, tronc unique, couronne de cinq branches vers 1,5 m, gourmand sur le tronc, coussinets floraux portant fleurs et cabosses">
+  <style>
+    .t { font: 18px sans-serif; fill: #1d271e; }
+    .b { font: bold 18px sans-serif; fill: #1d271e; }
+    .s { font: italic 16px sans-serif; fill: #5a6556; }
+    .trait { stroke: #5a6556; stroke-width: 1.5; fill: none; }
+    .feuillage { fill: #6fae5c; stroke: #3f7a35; stroke-width: 2; opacity: 0.9; }
+    .branche { stroke: #7a5a38; stroke-width: 9; fill: none; stroke-linecap: round; }
+    .racine { stroke: #8a6a45; stroke-width: 5; fill: none; stroke-linecap: round; }
+    .fine { stroke: #8a6a45; stroke-width: 2; fill: none; stroke-linecap: round; }
+  </style>
+  <rect width="640" height="760" fill="#ffffff"/>
+  <rect x="0" y="560" width="640" height="200" fill="#f3e7d3"/>
+  <line x1="0" y1="560" x2="640" y2="560" stroke="#8a5a10" stroke-width="3"/>
+  <text class="s" x="20" y="34">Cacaoyer adulte bien formé (schéma, sans échelle exacte)</text>
+
+  <!-- Feuillage -->
+  <ellipse class="feuillage" cx="112" cy="238" rx="72" ry="40"/>
+  <ellipse class="feuillage" cx="186" cy="150" rx="72" ry="46"/>
+  <ellipse class="feuillage" cx="250" cy="200" rx="62" ry="40"/>
+  <ellipse class="feuillage" cx="322" cy="112" rx="78" ry="50"/>
+  <ellipse class="feuillage" cx="392" cy="196" rx="62" ry="40"/>
+  <ellipse class="feuillage" cx="458" cy="158" rx="72" ry="46"/>
+  <ellipse class="feuillage" cx="528" cy="246" rx="72" ry="40"/>
+
+  <!-- Tronc et branches -->
+  <path d="M286,560 L293,336 L318,336 L326,560 Z" fill="#8b6a45" stroke="#5e4428" stroke-width="2"/>
+  <path class="branche" d="M300,342 C250,302 190,282 112,252"/>
+  <path class="branche" d="M302,340 C272,282 232,222 186,164"/>
+  <path class="branche" d="M305,338 C306,282 312,204 322,134"/>
+  <path class="branche" d="M309,340 C352,282 402,232 456,172"/>
+  <path class="branche" d="M311,342 C372,312 442,292 526,262"/>
+  <circle cx="306" cy="338" r="7" fill="#c0392b"/>
+
+  <!-- Gourmand sur le tronc -->
+  <path d="M292,486 C270,476 262,446 262,404" stroke="#8fae4a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="252" cy="400" rx="15" ry="7" fill="#9cc56a" transform="rotate(-30 252 400)"/>
+  <ellipse cx="272" cy="398" rx="15" ry="7" fill="#9cc56a" transform="rotate(30 272 398)"/>
+
+  <!-- Cabosses, fleurs -->
+  <g stroke="#9a6b12" stroke-width="2">
+    <ellipse cx="333" cy="440" rx="13" ry="25" fill="#e7b53b"/>
+    <ellipse cx="331" cy="510" rx="12" ry="23" fill="#7fae4a" stroke="#4f7a2a"/>
+    <ellipse cx="160" cy="276" rx="10" ry="19" fill="#e7b53b"/>
+  </g>
+  <path d="M333,416 L333,464 M327,418 Q323,440 327,462 M339,418 Q343,440 339,462" stroke="#9a6b12" stroke-width="1.2" fill="none"/>
+  <g fill="#f6d5df" stroke="#b5627e" stroke-width="1.5">
+    <circle cx="289" cy="526" r="4"/><circle cx="295" cy="532" r="4"/><circle cx="286" cy="512" r="4"/>
+  </g>
+
+  <!-- Repère de hauteur -->
+  <line class="trait" x1="606" y1="338" x2="606" y2="560"/>
+  <line class="trait" x1="598" y1="338" x2="614" y2="338"/>
+  <line class="trait" x1="598" y1="560" x2="614" y2="560"/>
+  <text class="b" x="540" y="454">1,5 m</text>
+
+  <!-- Étiquettes à droite -->
+  <path class="trait" d="M314,340 L350,372"/>
+  <text class="b" x="354" y="378">Couronne (jorquette)</text>
+  <text class="t" x="354" y="400">vers 1,5 m : 5 branches</text>
+  <text class="t" x="354" y="422">charpentières</text>
+  <path class="trait" d="M336,506 L352,500"/>
+  <text class="b" x="356" y="496">Coussinets floraux :</text>
+  <text class="t" x="356" y="518">fleurs et cabosses sur</text>
+  <text class="t" x="356" y="540">le tronc et les branches</text>
+
+  <!-- Étiquettes à gauche -->
+  <path class="trait" d="M248,404 L206,424"/>
+  <text class="b" x="30" y="430">Gourmand</text>
+  <text class="t" x="30" y="452">pousse verticale sur</text>
+  <text class="t" x="30" y="474">le tronc : à couper</text>
+  <path class="trait" d="M286,560 L210,540"/>
+  <text class="b" x="140" y="536">Collet</text>
+
+  <!-- Racines -->
+  <path class="racine" d="M300,566 C240,574 180,582 96,594"/>
+  <path class="racine" d="M312,566 C370,574 440,584 540,592"/>
+  <path class="racine" d="M296,570 C260,590 220,604 170,618"/>
+  <path class="racine" d="M314,570 C350,590 400,602 460,616"/>
+  <path class="fine" d="M130,590 L112,606 M200,580 L188,600 M480,588 L500,604 M410,582 L424,600 M190,612 L170,630 M440,612 L462,628"/>
+  <path d="M306,560 L300,742" stroke="#8a6a45" stroke-width="9" stroke-linecap="round"/>
+  <path class="trait" d="M120,600 L120,640"/>
+  <text class="b" x="24" y="664">Racines latérales (8 à 10)</text>
+  <text class="t" x="24" y="686">dans les 20 à 30 premiers cm</text>
+  <path class="trait" d="M304,700 L340,700"/>
+  <text class="b" x="346" y="694">Pivot</text>
+  <text class="t" x="346" y="716">jusqu'à 1,5 à 2 m de profondeur</text>
+</svg>

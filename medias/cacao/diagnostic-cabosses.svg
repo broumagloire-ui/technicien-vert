@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 780" role="img" aria-label="Diagnostic des cabosses : saine et mûre, piqûres de mirides, pourriture brune, cabosse momifiée, swollen shoot, chérelles desséchées">
+  <style>
+    .nom { font: bold 18px sans-serif; fill: #1d271e; text-anchor: middle; }
+    .t { font: 15px sans-serif; fill: #1d271e; text-anchor: middle; }
+    .cadre { fill: none; stroke: #dad7c8; stroke-width: 2; }
+    .ped { fill: #6b5a2a; }
+    .sil { stroke-width: 1.5; fill: none; }
+  </style>
+  <defs>
+    <path id="forme" d="M0,-96 C44,-93 60,-40 58,10 C56,60 34,96 0,99 C-34,96 -56,60 -58,10 C-60,-40 -44,-93 0,-96 Z"/>
+    <radialGradient id="pourri" cx="0.35" cy="0.25" r="0.75">
+      <stop offset="0" stop-color="#4a2e1a"/><stop offset="0.85" stop-color="#6b4226"/><stop offset="1" stop-color="#6b4226"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="780" fill="#ffffff"/>
+  <rect class="cadre" x="6" y="6" width="204" height="380" rx="12"/>
+  <rect class="cadre" x="218" y="6" width="204" height="380" rx="12"/>
+  <rect class="cadre" x="430" y="6" width="204" height="380" rx="12"/>
+  <rect class="cadre" x="6" y="394" width="204" height="380" rx="12"/>
+  <rect class="cadre" x="218" y="394" width="204" height="380" rx="12"/>
+  <rect class="cadre" x="430" y="394" width="204" height="380" rx="12"/>
+
+  <!-- 1 Saine -->
+  <g transform="translate(108,150)">
+    <rect class="ped" x="-5" y="-118" width="10" height="24" rx="3"/>
+    <use href="#forme" fill="#eba83a" stroke="#9a6b12" stroke-width="2.5"/>
+    <path class="sil" stroke="#b07a1c" d="M0,-95 C3,-30 3,40 0,98 M-30,-86 C-46,-30 -44,40 -18,94 M30,-86 C46,-30 44,40 18,94"/>
+  </g>
+  <text class="nom" x="108" y="290">Saine et mûre</text>
+  <text class="t" x="108" y="314">aux 3/4 jaune ou orangée :</text>
+  <text class="t" x="108" y="334">à récolter</text>
+
+  <!-- 2 Mirides -->
+  <g transform="translate(320,150)">
+    <rect class="ped" x="-5" y="-118" width="10" height="24" rx="3"/>
+    <use href="#forme" fill="#a9c45a" stroke="#5a7a2a" stroke-width="2.5"/>
+    <path class="sil" stroke="#7a9a3a" d="M0,-95 C3,-30 3,40 0,98 M-30,-86 C-46,-30 -44,40 -18,94 M30,-86 C46,-30 44,40 18,94"/>
+    <g fill="#1d1d1d"><circle cx="-14" cy="-70" r="5"/><circle cx="10" cy="-78" r="4.5"/><circle cx="22" cy="-58" r="5"/><circle cx="-26" cy="-48" r="4.5"/><circle cx="4" cy="-50" r="5"/><circle cx="-6" cy="-24" r="4.5"/><circle cx="30" cy="-28" r="4"/><circle cx="-34" cy="-14" r="4"/><circle cx="16" cy="0" r="4"/></g>
+  </g>
+  <text class="nom" x="320" y="290">Piqûres de mirides</text>
+  <text class="t" x="320" y="314">petites taches noires rondes,</text>
+  <text class="t" x="320" y="334">bien séparées, surtout</text>
+  <text class="t" x="320" y="354">vers le pédoncule</text>
+
+  <!-- 3 Pourriture brune -->
+  <g transform="translate(532,150)">
+    <rect class="ped" x="-5" y="-118" width="10" height="24" rx="3"/>
+    <use href="#forme" fill="#a9c45a" stroke="#5a7a2a" stroke-width="2.5"/>
+    <clipPath id="cp"><use href="#forme"/></clipPath>
+    <g clip-path="url(#cp)">
+      <path d="M-70,110 L-70,-10 C-30,-24 10,-4 70,-30 L70,110 Z" fill="url(#pourri)"/>
+      <path d="M-70,-10 C-30,-24 10,-4 70,-30" stroke="#2e1a0e" stroke-width="2.5" fill="none"/>
+      <g fill="#f4f1ea" opacity="0.9"><circle cx="-20" cy="40" r="6"/><circle cx="6" cy="30" r="5"/><circle cx="-6" cy="62" r="7"/><circle cx="22" cy="54" r="5"/><circle cx="-30" cy="72" r="5"/><circle cx="10" cy="80" r="6"/></g>
+    </g>
+  </g>
+  <text class="nom" x="532" y="290">Pourriture brune</text>
+  <text class="t" x="532" y="314">tache brune à front net,</text>
+  <text class="t" x="532" y="334">feutrage blanc ; cortex</text>
+  <text class="t" x="532" y="354">ferme, odeur de poisson</text>
+
+  <!-- 4 Momie -->
+  <g transform="translate(108,540)">
+    <rect class="ped" x="-5" y="-118" width="10" height="24" rx="3"/>
+    <path d="M0,-94 C36,-90 50,-40 48,10 C46,56 28,90 0,94 C-28,90 -46,56 -48,10 C-50,-40 -36,-90 0,-94 Z" fill="#2e2620" stroke="#111" stroke-width="2.5"/>
+    <path d="M-20,-60 C-10,-20 -22,30 -10,70 M16,-66 C24,-20 12,30 20,70 M-36,-10 C-30,20 -34,40 -26,60" stroke="#5a4a3a" stroke-width="2" fill="none"/>
+  </g>
+  <text class="nom" x="108" y="678">Cabosse momifiée</text>
+  <text class="t" x="108" y="702">noire, sèche, restée sur</text>
+  <text class="t" x="108" y="722">l'arbre : réserve de spores,</text>
+  <text class="t" x="108" y="742">à enlever et sortir</text>
+
+  <!-- 5 Swollen shoot -->
+  <g transform="translate(320,560)">
+    <rect class="ped" x="-5" y="-82" width="10" height="24" rx="3"/>
+    <ellipse cx="0" cy="0" rx="46" ry="58" fill="#8fb04a" stroke="#4f6b2a" stroke-width="2.5"/>
+    <g fill="#4f6b2a" opacity="0.75"><ellipse cx="-16" cy="-24" rx="12" ry="7"/><ellipse cx="14" cy="-6" rx="10" ry="8"/><ellipse cx="-10" cy="22" rx="14" ry="7"/><ellipse cx="18" cy="34" rx="9" ry="6"/></g>
+  </g>
+  <text class="nom" x="320" y="678">Swollen shoot ?</text>
+  <text class="t" x="320" y="702">petite, ronde, marbrures</text>
+  <text class="t" x="320" y="722">vert sombre : à confirmer sur</text>
+  <text class="t" x="320" y="742">feuilles, gourmands, racines</text>
+
+  <!-- 6 Wilt -->
+  <g transform="translate(532,520)">
+    <line x1="-60" y1="-70" x2="60" y2="-70" stroke="#8b6a45" stroke-width="12" stroke-linecap="round"/>
+    <g fill="#2e2620" stroke="#111" stroke-width="1.5">
+      <ellipse cx="-34" cy="-34" rx="9" ry="22"/><ellipse cx="0" cy="-30" rx="10" ry="26"/><ellipse cx="34" cy="-36" rx="8" ry="20"/>
+    </g>
+    <ellipse cx="18" cy="40" rx="10" ry="24" fill="#a9c45a" stroke="#5a7a2a" stroke-width="2"/>
+    <line x1="18" y1="16" x2="18" y2="-62" stroke="#6b5a2a" stroke-width="3"/>
+    <line x1="-34" y1="-56" x2="-34" y2="-66" stroke="#6b5a2a" stroke-width="3"/>
+    <line x1="0" y1="-56" x2="0" y2="-66" stroke="#6b5a2a" stroke-width="3"/>
+    <line x1="34" y1="-56" x2="34" y2="-66" stroke="#6b5a2a" stroke-width="3"/>
+  </g>
+  <text class="nom" x="532" y="678">Chérelles desséchées</text>
+  <text class="t" x="532" y="702">« wilt » : l'arbre se</text>
+  <text class="t" x="532" y="722">décharge, c'est normal</text>
+  <text class="t" x="532" y="742">dans une certaine mesure</text>
+</svg>

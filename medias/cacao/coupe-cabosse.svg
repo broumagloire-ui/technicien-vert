@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="img" aria-label="Coupe d'une cabosse : pédoncule, cortex en trois couches, fèves en cinq rangées autour du placenta, et détail d'une fève avec pulpe, tégument, cotylédons et germe au gros bout">
+  <style>
+    .t { font: 17px sans-serif; fill: #1d271e; }
+    .b { font: bold 17px sans-serif; fill: #1d271e; }
+    .s { font: italic 15.5px sans-serif; fill: #5a6556; }
+    .trait { stroke: #5a6556; stroke-width: 1.5; fill: none; }
+    .feve { fill: #8a4a6a; stroke: #f7f2e6; stroke-width: 4; }
+  </style>
+  <rect width="640" height="560" fill="#ffffff"/>
+  <text class="s" x="20" y="30">Cabosse coupée dans la longueur</text>
+
+  <!-- Cabosse -->
+  <rect x="146" y="44" width="16" height="34" rx="4" fill="#6b5a2a"/>
+  <path d="M154,72 C238,76 270,170 268,270 C266,370 226,470 154,500 C82,470 42,370 40,270 C38,170 70,76 154,72 Z" fill="#e7b53b" stroke="#9a6b12" stroke-width="3"/>
+  <path d="M154,94 C222,98 248,180 246,270 C244,360 212,450 154,476 C96,450 64,360 62,270 C60,180 86,98 154,94 Z" fill="#f2d98c" stroke="#c9a24a" stroke-width="2"/>
+  <path d="M154,108 C212,112 234,186 232,270 C230,354 202,438 154,462 C106,438 78,354 76,270 C74,186 96,112 154,108 Z" fill="#fbf7ec" stroke="#d9c9a0" stroke-width="2"/>
+  <line x1="154" y1="112" x2="154" y2="456" stroke="#c9b27a" stroke-width="6"/>
+  <g class="feve">
+    <ellipse cx="124" cy="150" rx="18" ry="12" transform="rotate(-20 124 150)"/>
+    <ellipse cx="184" cy="150" rx="18" ry="12" transform="rotate(20 184 150)"/>
+    <ellipse cx="114" cy="190" rx="20" ry="13" transform="rotate(-15 114 190)"/>
+    <ellipse cx="194" cy="190" rx="20" ry="13" transform="rotate(15 194 190)"/>
+    <ellipse cx="108" cy="232" rx="21" ry="13" transform="rotate(-10 108 232)"/>
+    <ellipse cx="200" cy="232" rx="21" ry="13" transform="rotate(10 200 232)"/>
+    <ellipse cx="106" cy="274" rx="21" ry="13"/>
+    <ellipse cx="202" cy="274" rx="21" ry="13"/>
+    <ellipse cx="108" cy="316" rx="21" ry="13" transform="rotate(10 108 316)"/>
+    <ellipse cx="200" cy="316" rx="21" ry="13" transform="rotate(-10 200 316)"/>
+    <ellipse cx="114" cy="358" rx="20" ry="13" transform="rotate(15 114 358)"/>
+    <ellipse cx="194" cy="358" rx="20" ry="13" transform="rotate(-15 194 358)"/>
+    <ellipse cx="124" cy="398" rx="18" ry="12" transform="rotate(20 124 398)"/>
+    <ellipse cx="184" cy="398" rx="18" ry="12" transform="rotate(-20 184 398)"/>
+    <ellipse cx="140" cy="432" rx="14" ry="10" transform="rotate(30 140 432)"/>
+    <ellipse cx="168" cy="432" rx="14" ry="10" transform="rotate(-30 168 432)"/>
+  </g>
+
+  <path class="trait" d="M162,60 L300,56"/>
+  <text class="b" x="304" y="62">Pédoncule</text>
+  <text class="t" x="304" y="82">(le couper net à la récolte)</text>
+  <path class="trait" d="M262,200 L300,140"/>
+  <text class="b" x="304" y="128">Cortex (coque) : 3 couches</text>
+  <text class="t" x="304" y="148">épicarpe, mésocarpe, endocarpe</text>
+  <path class="trait" d="M154,180 L300,200"/>
+  <text class="b" x="304" y="196">Placenta (rachis)</text>
+  <text class="t" x="304" y="216">les fèves y sont attachées</text>
+  <path class="trait" d="M214,316 L300,280"/>
+  <text class="b" x="304" y="268">30 à 40 fèves</text>
+  <text class="t" x="304" y="288">en 5 rangées, dans la pulpe</text>
+
+  <!-- Fève en détail -->
+  <text class="s" x="330" y="346">Une fève fraîche, coupée</text>
+  <ellipse cx="460" cy="440" rx="120" ry="70" fill="#fbf7ec" stroke="#d9c9a0" stroke-width="3"/>
+  <ellipse cx="460" cy="440" rx="92" ry="50" fill="#d8c3a8" stroke="#8a6a45" stroke-width="3"/>
+  <path d="M378,440 C410,416 510,416 548,440 C510,464 410,464 378,440 Z" fill="#7a3a64"/>
+  <path d="M384,440 L544,440" stroke="#5a2448" stroke-width="2"/>
+  <ellipse cx="380" cy="440" rx="9" ry="6" fill="#f2e3b0" stroke="#8a6a45" stroke-width="1.5"/>
+  <path class="trait" d="M480,374 L520,358"/>
+  <text class="b" x="524" y="364">Pulpe</text>
+  <path class="trait" d="M540,416 L578,398"/>
+  <text class="b" x="560" y="394">Tégument</text>
+  <path class="trait" d="M480,446 L560,506"/>
+  <text class="b" x="500" y="528">Cotylédons</text>
+  <text class="t" x="500" y="548">(couleur du chocolat)</text>
+  <path class="trait" d="M378,446 L350,506"/>
+  <text class="b" x="300" y="528">Germe</text>
+  <text class="t" x="300" y="548">au gros bout</text>
+</svg>

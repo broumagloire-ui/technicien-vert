@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" role="img" aria-label="Dispositif de plantation du cacaoyer : lignes sud-nord, 3 m entre les lignes et 2,5 m sur la ligne, bananiers au centre de chaque rectangle de quatre cacaoyers ; trou de 40 cm rebouché terre de surface au fond, et mise en place du plant">
+  <style>
+    .t { font: 16.5px sans-serif; fill: #1d271e; }
+    .b { font: bold 17px sans-serif; fill: #1d271e; }
+    .s { font: italic 15.5px sans-serif; fill: #5a6556; }
+    .titre { font: bold 18px sans-serif; fill: #2f6b3a; }
+    .trait { stroke: #5a6556; stroke-width: 1.5; fill: none; }
+    .cote { stroke: #c0392b; stroke-width: 1.8; fill: none; }
+    .cadre { fill: none; stroke: #dad7c8; stroke-width: 2; }
+    .cac { fill: #3f8a3a; stroke: #1f5a1f; stroke-width: 2; }
+    .ligne { stroke: #cfe3c4; stroke-width: 2; stroke-dasharray: 6 5; }
+  </style>
+  <defs>
+    <g id="ban">
+      <path d="M0,0 L0,-17 M0,0 L16,-6 M0,0 L10,14 M0,0 L-10,14 M0,0 L-16,-6" stroke="#b5c93a" stroke-width="7" stroke-linecap="round"/>
+      <circle r="4" fill="#7a8f2a"/>
+    </g>
+  </defs>
+  <rect width="640" height="760" fill="#ffffff"/>
+  <text class="titre" x="16" y="28">Vue de dessus</text>
+
+  <!-- lignes de plantation -->
+  <g class="ligne">
+    <line x1="80" y1="60" x2="80" y2="420"/><line x1="170" y1="60" x2="170" y2="420"/><line x1="260" y1="60" x2="260" y2="420"/>
+    <line x1="350" y1="60" x2="350" y2="420"/><line x1="440" y1="60" x2="440" y2="420"/><line x1="530" y1="60" x2="530" y2="420"/>
+  </g>
+  <g id="col">
+    <circle class="cac" cx="80" cy="90" r="13"/><circle class="cac" cx="80" cy="165" r="13"/><circle class="cac" cx="80" cy="240" r="13"/><circle class="cac" cx="80" cy="315" r="13"/><circle class="cac" cx="80" cy="390" r="13"/>
+  </g>
+  <use href="#col" x="90"/><use href="#col" x="180"/><use href="#col" x="270"/><use href="#col" x="360"/><use href="#col" x="450"/>
+  <g id="bcol">
+    <use href="#ban" x="125" y="127"/><use href="#ban" x="125" y="202"/><use href="#ban" x="125" y="277"/><use href="#ban" x="125" y="352"/>
+  </g>
+  <use href="#bcol" x="90"/><use href="#bcol" x="180"/><use href="#bcol" x="270"/><use href="#bcol" x="360"/>
+
+  <line class="cote" x1="260" y1="48" x2="350" y2="48"/>
+  <text class="b" x="288" y="42">3 m</text>
+  <line class="cote" x1="556" y1="90" x2="556" y2="165"/>
+  <text class="b" x="564" y="134">2,5 m</text>
+  <path d="M600,250 L600,200" stroke="#1d271e" stroke-width="3" marker-end="url(#fl)"/>
+  <defs><marker id="fl" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1d271e"/></marker></defs>
+  <text class="b" x="593" y="190">N</text>
+  <text class="s" x="560" y="280">lignes</text>
+  <text class="s" x="560" y="298">sud-nord</text>
+
+  <circle class="cac" cx="40" cy="452" r="11"/>
+  <text class="t" x="60" y="458">cacaoyer : 1 333 pieds/ha (3 m × 2,5 m)</text>
+  <use href="#ban" x="40" y="490"/>
+  <text class="t" x="60" y="496">bananier plantain : même densité, au centre</text>
+  <text class="t" x="60" y="516">de 4 cacaoyers, planté 6 à 12 mois avant</text>
+
+  <!-- Trou -->
+  <rect class="cadre" x="8" y="540" width="306" height="212" rx="12"/>
+  <text class="titre" x="20" y="566">Le trou de 40 cm</text>
+  <rect x="40" y="598" width="250" height="140" fill="#c9764a"/>
+  <rect x="110" y="610" width="110" height="110" fill="#e4b07a" stroke="#7a4a2a" stroke-width="2"/>
+  <rect x="110" y="672" width="110" height="48" fill="#5a4030"/>
+  <path d="M104,612 C140,590 190,590 226,612" fill="#e4b07a" stroke="#7a4a2a" stroke-width="2"/>
+  <text class="t" x="120" y="702" fill="#ffffff" style="fill:#ffffff">terre noire</text>
+  <text class="t" x="126" y="652">terre rouge</text>
+  <path class="trait" d="M230,604 L250,584"/>
+  <text class="s" x="200" y="580">petite voûte</text>
+  <line class="cote" x1="96" y1="610" x2="96" y2="720"/>
+  <text class="b" x="44" y="670">40</text>
+  <text class="b" x="44" y="690">cm</text>
+
+  <!-- Plant -->
+  <rect class="cadre" x="326" y="540" width="306" height="212" rx="12"/>
+  <text class="titre" x="338" y="566">Mettre le plant en place</text>
+  <line x1="340" y1="660" x2="620" y2="660" stroke="#8a5a10" stroke-width="3"/>
+  <rect x="440" y="660" width="40" height="56" fill="#7a5a3a"/>
+  <line x1="460" y1="660" x2="460" y2="596" stroke="#5f8f3a" stroke-width="5"/>
+  <ellipse cx="446" cy="600" rx="14" ry="6" fill="#6fae5c"/><ellipse cx="474" cy="610" rx="14" ry="6" fill="#6fae5c"/>
+  <path d="M400,656 L432,652 M488,652 L520,656" stroke="#a8862a" stroke-width="6" stroke-linecap="round"/>
+  <line class="cote" x1="436" y1="716" x2="484" y2="716"/>
+  <path class="trait" d="M464,660 L520,616"/>
+  <text class="t" x="524" y="606">collet au</text>
+  <text class="t" x="524" y="624">niveau du sol</text>
+  <text class="t" x="338" y="690">paillis en</text>
+  <text class="t" x="338" y="708">couronne</text>
+  <text class="t" x="494" y="700">fond du sachet</text>
+  <text class="t" x="494" y="718">coupé (4 cm)</text>
+  <text class="s" x="338" y="742">pas de cuvette au pied</text>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-label="La fleur du cacaoyer (sépales, pétales à cupule et ligule, staminodes, étamines cachées, pistil) et les trois gestes de la pollinisation manuelle">
+  <style>
+    .t { font: 16.5px sans-serif; fill: #1d271e; }
+    .b { font: bold 17px sans-serif; fill: #1d271e; }
+    .s { font: italic 15.5px sans-serif; fill: #5a6556; }
+    .titre { font: bold 19px sans-serif; fill: #2f6b3a; }
+    .trait { stroke: #5a6556; stroke-width: 1.5; fill: none; }
+    .cadre { fill: none; stroke: #dad7c8; stroke-width: 2; }
+    .sepale { fill: #f7e4ea; stroke: #c48a9c; stroke-width: 2; }
+    .ligule { fill: #f7efc2; stroke: #b9a24a; stroke-width: 2; }
+    .cupule { fill: #fbf7f0; stroke: #9a5a7a; stroke-width: 2; }
+    .stami { stroke: #6b2a5e; stroke-width: 5; stroke-linecap: round; }
+    .manchon { fill: #eaf2f8; stroke: #6f8faa; stroke-width: 2; opacity: 0.9; }
+  </style>
+  <rect width="640" height="800" fill="#ffffff"/>
+  <text class="s" x="20" y="28">Fleur du cacaoyer, très agrandie (réelle : 1 à 1,5 cm)</text>
+
+  <!-- Fleur -->
+  <line x1="170" y1="352" x2="170" y2="262" stroke="#7a8f3a" stroke-width="6"/>
+  <ellipse cx="170" cy="352" rx="22" ry="8" fill="#8b6a45"/>
+  <path class="sepale" d="M170,262 L70,250 L80,236 Z"/>
+  <path class="sepale" d="M170,262 L270,250 L260,236 Z"/>
+  <path class="sepale" d="M170,262 L108,196 L124,190 Z"/>
+  <path class="sepale" d="M170,262 L232,196 L216,190 Z"/>
+  <path class="ligule" d="M128,246 C108,256 92,272 86,296 C84,306 96,308 102,300 C110,284 122,268 138,258 Z"/>
+  <path class="ligule" d="M212,246 C232,256 248,272 254,296 C256,306 244,308 238,300 C230,284 218,268 202,258 Z"/>
+  <path class="cupule" d="M150,256 C126,250 118,226 132,214 C142,222 148,238 156,248 Z"/>
+  <path class="cupule" d="M190,256 C214,250 222,226 208,214 C198,222 192,238 184,248 Z"/>
+  <path d="M132,222 L148,244 M140,218 L152,240" stroke="#9a5a7a" stroke-width="1.5"/>
+  <circle cx="138" cy="230" r="4" fill="#e8c34a" stroke="#8a6a1a"/>
+  <circle cx="202" cy="230" r="4" fill="#e8c34a" stroke="#8a6a1a"/>
+  <line class="stami" x1="154" y1="250" x2="160" y2="156"/>
+  <line class="stami" x1="162" y1="250" x2="165" y2="150"/>
+  <line class="stami" x1="178" y1="250" x2="175" y2="150"/>
+  <line class="stami" x1="186" y1="250" x2="180" y2="156"/>
+  <ellipse cx="170" cy="248" rx="10" ry="13" fill="#d8e8b8" stroke="#6b8a3a" stroke-width="2"/>
+  <line x1="170" y1="236" x2="170" y2="176" stroke="#f4f0e0" stroke-width="4"/>
+  <line x1="170" y1="236" x2="170" y2="176" stroke="#c9c2a0" stroke-width="1"/>
+  <circle cx="170" cy="174" r="4" fill="#f4f0e0" stroke="#a89f70"/>
+
+  <!-- Étiquettes -->
+  <path class="trait" d="M182,158 L330,66"/>
+  <text class="b" x="334" y="62">Staminodes (5)</text>
+  <text class="t" x="334" y="82">stériles, violets, dressés</text>
+  <text class="t" x="334" y="102">en cage autour du pistil</text>
+  <path class="trait" d="M174,176 L330,136"/>
+  <text class="b" x="334" y="140">Pistil : ovaire + style</text>
+  <text class="t" x="334" y="160">le stigmate reçoit le pollen</text>
+  <path class="trait" d="M206,230 L330,200"/>
+  <text class="b" x="334" y="200">Pétale : cupule</text>
+  <text class="t" x="334" y="220">capuchon qui cache une</text>
+  <text class="t" x="334" y="240">étamine fertile (pollen)</text>
+  <path class="trait" d="M248,292 L330,276"/>
+  <text class="b" x="334" y="280">… puis ligule</text>
+  <text class="t" x="334" y="300">bout du pétale, en cuillère</text>
+  <path class="trait" d="M240,214 L330,320"/>
+  <text class="b" x="334" y="330">Sépales (5)</text>
+  <path class="trait" d="M192,352 L330,356"/>
+  <text class="t" x="334" y="362">pédicelle, sur un coussinet floral</text>
+  <text class="s" x="20" y="392">Le pollen est collant : de petits moucherons le transportent, pas le vent.</text>
+
+  <!-- Pollinisation manuelle -->
+  <text class="titre" x="20" y="430">Pollinisation manuelle (contrôlée)</text>
+  <rect class="cadre" x="8" y="444" width="202" height="250" rx="12"/>
+  <rect class="cadre" x="219" y="444" width="202" height="250" rx="12"/>
+  <rect class="cadre" x="430" y="444" width="202" height="250" rx="12"/>
+
+  <text class="b" x="20" y="470">① La veille</text>
+  <line x1="60" y1="600" x2="60" y2="500" stroke="#8b6a45" stroke-width="16"/>
+  <line x1="66" y1="560" x2="98" y2="548" stroke="#7a8f3a" stroke-width="3"/>
+  <ellipse cx="104" cy="544" rx="9" ry="13" fill="#f7e4ea" stroke="#c48a9c" stroke-width="2" transform="rotate(30 104 544)"/>
+  <rect class="manchon" x="84" y="510" width="44" height="64" rx="6" transform="rotate(30 106 542)"/>
+  <text class="t" x="20" y="624">bouton de l'arbre</text>
+  <text class="t" x="20" y="644">mère enfermé dans</text>
+  <text class="t" x="20" y="664">un manchon</text>
+
+  <text class="b" x="231" y="470">② Le matin</text>
+  <ellipse cx="300" cy="540" rx="24" ry="10" fill="#f7e4ea" stroke="#c48a9c" stroke-width="2"/>
+  <line x1="300" y1="530" x2="300" y2="500" stroke="#e8c34a" stroke-width="3"/>
+  <circle cx="300" cy="498" r="5" fill="#e8c34a" stroke="#8a6a1a"/>
+  <path d="M330,480 L306,500 M340,488 L308,504" stroke="#5a6556" stroke-width="3" stroke-linecap="round"/>
+  <text class="t" x="231" y="600">fleur ouverte de</text>
+  <text class="t" x="231" y="620">l'arbre père : dégager</text>
+  <text class="t" x="231" y="640">une étamine à la</text>
+  <text class="t" x="231" y="660">pince</text>
+
+  <text class="b" x="442" y="470">③ Polliniser</text>
+  <line x1="510" y1="580" x2="510" y2="520" stroke="#6b2a5e" stroke-width="4"/>
+  <ellipse cx="510" cy="584" rx="9" ry="11" fill="#d8e8b8" stroke="#6b8a3a" stroke-width="2"/>
+  <circle cx="510" cy="516" r="5" fill="#f4f0e0" stroke="#a89f70"/>
+  <circle cx="530" cy="508" r="5" fill="#e8c34a" stroke="#8a6a1a"/>
+  <path d="M560,486 L534,506" stroke="#5a6556" stroke-width="3" stroke-linecap="round"/>
+  <rect x="566" y="560" width="50" height="28" rx="4" fill="#fff4d6" stroke="#9a6b12" stroke-width="2"/>
+  <text class="s" x="572" y="579">M × P</text>
+  <text class="t" x="442" y="620">frotter le pollen sur</text>
+  <text class="t" x="442" y="640">le stigmate, remettre</text>
+  <text class="t" x="442" y="660">le manchon, étiqueter</text>
+
+  <rect x="8" y="710" width="624" height="80" rx="12" fill="#fff4d6" stroke="#9a6b12" stroke-width="2"/>
+  <text class="b" x="24" y="740">5 à 6 mois plus tard : une cabosse hybride mûre,</text>
+  <text class="t" x="24" y="766">dont les fèves donneront des plants améliorés en pépinière.</text>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-label="De la cabosse au cacao marchand : écabossage, fermentation de six jours sur feuilles de bananier avec brassages au 2e et au 4e jour, séchage sur claie surélevée, et test à la coupe des fèves">
+  <style>
+    .titre { font: bold 18px sans-serif; fill: #2f6b3a; }
+    .j { font: bold 17px sans-serif; fill: #7a4a08; text-anchor: middle; }
+    .t { font: 15px sans-serif; fill: #1d271e; text-anchor: middle; }
+    .tg { font: 15.5px sans-serif; fill: #1d271e; }
+    .b { font: bold 16px sans-serif; fill: #1d271e; }
+    .cadre { fill: none; stroke: #dad7c8; stroke-width: 2; }
+    .fl { stroke: #5a6556; stroke-width: 2.5; fill: none; marker-end: url(#p); }
+    .cote { stroke: #c0392b; stroke-width: 1.8; fill: none; }
+  </style>
+  <defs>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5a6556"/></marker>
+    <g id="tas">
+      <path d="M-50,20 C-40,-24 40,-24 50,20 Z" fill="#7aa83a" stroke="#4f6b2a" stroke-width="2"/>
+      <path d="M-46,18 C-30,-6 -10,-14 0,-16 M46,18 C30,-6 10,-14 0,-16 M-20,20 L-6,-14 M20,20 L6,-14" stroke="#4f6b2a" stroke-width="1.5" fill="none"/>
+      <line x1="-56" y1="20" x2="56" y2="20" stroke="#8a5a10" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="640" height="800" fill="#ffffff"/>
+  <text class="titre" x="16" y="28">Écabosser puis fermenter 6 jours</text>
+  <rect class="cadre" x="6" y="40" width="628" height="230" rx="12"/>
+
+  <!-- J0 écabossage -->
+  <g transform="translate(78,120)">
+    <ellipse cx="-14" cy="6" rx="20" ry="32" fill="#eba83a" stroke="#9a6b12" stroke-width="2" transform="rotate(-20 -14 6)"/>
+    <path d="M10,-40 L36,6" stroke="#8b6a45" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <text class="j" x="78" y="186">Jour 0</text>
+  <text class="t" x="78" y="208">écabosser au</text>
+  <text class="t" x="78" y="226">gourdin, trier</text>
+
+  <path class="fl" d="M128,120 L156,120"/>
+  <use href="#tas" x="214" y="124"/>
+  <text class="j" x="214" y="186">Jour 0</text>
+  <text class="t" x="214" y="208">tas couvert de</text>
+  <text class="t" x="214" y="226">feuilles de bananier</text>
+  <text class="t" x="214" y="246">au moins 100 kg</text>
+
+  <path class="fl" d="M272,120 L300,120"/>
+  <use href="#tas" x="358" y="124"/>
+  <path d="M330,80 C346,64 370,64 386,80" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#p)"/>
+  <text class="j" x="358" y="186">Jours 2 et 4</text>
+  <text class="t" x="358" y="208">ouvrir, brasser,</text>
+  <text class="t" x="358" y="226">refermer</text>
+
+  <path class="fl" d="M416,120 L444,120"/>
+  <g transform="translate(530,120)">
+    <path d="M-60,20 L60,20 L48,-8 L-48,-8 Z" fill="#8a5a3a" stroke="#5a3a20" stroke-width="2"/>
+    <g fill="#6b3a24"><ellipse cx="-30" cy="-12" rx="9" ry="6"/><ellipse cx="-10" cy="-16" rx="9" ry="6"/><ellipse cx="10" cy="-12" rx="9" ry="6"/><ellipse cx="30" cy="-16" rx="9" ry="6"/></g>
+  </g>
+  <text class="j" x="530" y="186">Jour 6</text>
+  <text class="t" x="530" y="208">sortir les fèves,</text>
+  <text class="t" x="530" y="226">sécher tout de suite</text>
+
+  <!-- Séchage -->
+  <text class="titre" x="16" y="306">Sécher sur claie : de 60 % à 8 % d'humidité</text>
+  <rect class="cadre" x="6" y="318" width="628" height="250" rx="12"/>
+  <circle cx="586" cy="360" r="20" fill="#f2c94c"/>
+  <g stroke="#f2c94c" stroke-width="3"><line x1="586" y1="330" x2="586" y2="322"/><line x1="556" y1="360" x2="548" y2="360"/><line x1="565" y1="339" x2="559" y2="333"/><line x1="607" y1="339" x2="613" y2="333"/></g>
+  <line x1="40" y1="520" x2="460" y2="520" stroke="#8a5a10" stroke-width="3"/>
+  <rect x="70" y="420" width="10" height="100" fill="#8b6a45"/>
+  <rect x="420" y="420" width="10" height="100" fill="#8b6a45"/>
+  <rect x="60" y="410" width="380" height="12" fill="#c9a86a" stroke="#8b6a45" stroke-width="2"/>
+  <rect x="64" y="400" width="372" height="10" fill="#7a4a2e"/>
+  <line class="cote" x1="46" y1="422" x2="46" y2="518"/>
+  <text class="b" x="12" y="476">1 m</text>
+  <text class="b" x="70" y="384">natte de 2 m de large, longueur au besoin</text>
+  <text class="tg" x="476" y="420">couche de 3-4 cm</text>
+  <text class="tg" x="476" y="440">(15-20 kg/m²)</text>
+  <text class="tg" x="476" y="470">remuer souvent,</text>
+  <text class="tg" x="476" y="490">trier les fèves</text>
+  <text class="tg" x="476" y="510">plates</text>
+  <text class="tg" x="24" y="550">Le soir et sous la pluie : rassembler en tas et couvrir. 7 à 15 jours.</text>
+
+  <!-- Test à la coupe -->
+  <text class="titre" x="16" y="604">Couper des fèves sèches pour juger</text>
+  <rect class="cadre" x="6" y="616" width="628" height="176" rx="12"/>
+  <g transform="translate(86,676)">
+    <ellipse rx="34" ry="24" fill="#6f6f6f" stroke="#3a3a3a" stroke-width="2"/>
+    <path d="M-30,0 L30,0" stroke="#4a4a4a" stroke-width="2"/>
+  </g>
+  <text class="j" x="86" y="726">ardoisée</text>
+  <text class="t" x="86" y="746">non fermentée</text>
+  <g transform="translate(240,676)">
+    <ellipse rx="34" ry="24" fill="#6b2a5e" stroke="#3a1a30" stroke-width="2"/>
+    <path d="M-30,0 L30,0" stroke="#4a1a40" stroke-width="2"/>
+  </g>
+  <text class="j" x="240" y="726">violette</text>
+  <text class="t" x="240" y="746">fermentation</text>
+  <text class="t" x="240" y="764">trop courte</text>
+  <g transform="translate(394,676)">
+    <ellipse rx="34" ry="24" fill="#7a4a2a" stroke="#3a2010" stroke-width="2"/>
+    <path d="M-30,0 L-14,-6 L0,4 L14,-6 L30,0" stroke="#4a2a14" stroke-width="2" fill="none"/>
+  </g>
+  <text class="j" x="394" y="726">brune</text>
+  <text class="t" x="394" y="746">bien fermentée</text>
+  <g transform="translate(548,676)">
+    <ellipse rx="34" ry="24" fill="#7a4a2a" stroke="#3a2010" stroke-width="2"/>
+    <g fill="#e8ecd8"><circle cx="-12" cy="-6" r="6"/><circle cx="8" cy="4" r="7"/><circle cx="18" cy="-10" r="4"/></g>
+  </g>
+  <text class="j" x="548" y="726">moisie</text>
+  <text class="t" x="548" y="746">séchage raté :</text>
+  <text class="t" x="548" y="764">rejetée</text>
+</svg>

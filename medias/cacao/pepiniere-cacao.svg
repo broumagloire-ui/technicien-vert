@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" role="img" aria-label="Pépinière de cacaoyers : ombrière de 2 m couverte de palmes, planches de 1,20 m, allées de 60 cm, doubles rangées de 10 sachets, sachet de 15 sur 25 cm et position de la fève">
+  <style>
+    .t { font: 16.5px sans-serif; fill: #1d271e; }
+    .b { font: bold 17px sans-serif; fill: #1d271e; }
+    .s { font: italic 15.5px sans-serif; fill: #5a6556; }
+    .titre { font: bold 18px sans-serif; fill: #2f6b3a; }
+    .trait { stroke: #5a6556; stroke-width: 1.5; fill: none; }
+    .cote { stroke: #c0392b; stroke-width: 1.8; fill: none; }
+    .cadre { fill: none; stroke: #dad7c8; stroke-width: 2; }
+    .sac { fill: #3a3a3a; stroke: #1d1d1d; stroke-width: 1; }
+    .plant { stroke: #5f8f3a; stroke-width: 3; }
+  </style>
+  <rect width="640" height="760" fill="#ffffff"/>
+
+  <!-- Coupe de l'ombrière -->
+  <text class="titre" x="16" y="28">Coupe de l'ombrière</text>
+  <line x1="20" y1="300" x2="620" y2="300" stroke="#8a5a10" stroke-width="3"/>
+  <rect x="70" y="92" width="10" height="208" fill="#8b6a45"/>
+  <rect x="560" y="92" width="10" height="208" fill="#8b6a45"/>
+  <line x1="60" y1="92" x2="580" y2="92" stroke="#8b6a45" stroke-width="6"/>
+  <path d="M60,88 L90,66 L120,88 L150,66 L180,88 L210,66 L240,88 L270,66 L300,88 L330,66 L360,88 L390,66 L420,88 L450,66 L480,88 L510,66 L540,88 L570,66 L590,86" stroke="#4f8a3a" stroke-width="5" fill="none"/>
+  <path d="M62,110 L62,280 M56,120 L68,130 M56,150 L68,160 M56,180 L68,190 M56,210 L68,220 M56,240 L68,250" stroke="#4f8a3a" stroke-width="3" fill="none"/>
+  <path d="M578,110 L578,280 M572,120 L584,130 M572,150 L584,160 M572,180 L584,190 M572,210 L584,220 M572,240 L584,250" stroke="#4f8a3a" stroke-width="3" fill="none"/>
+  <!-- planches et sachets -->
+  <g>
+    <rect x="110" y="276" width="170" height="24" fill="#d9c7a8" stroke="#8a6a45"/>
+    <rect x="366" y="276" width="170" height="24" fill="#d9c7a8" stroke="#8a6a45"/>
+  </g>
+  <g class="sac">
+    <rect x="114" y="258" width="14" height="22"/><rect x="131" y="258" width="14" height="22"/><rect x="148" y="258" width="14" height="22"/><rect x="165" y="258" width="14" height="22"/><rect x="182" y="258" width="14" height="22"/><rect x="199" y="258" width="14" height="22"/><rect x="216" y="258" width="14" height="22"/><rect x="233" y="258" width="14" height="22"/><rect x="250" y="258" width="14" height="22"/><rect x="264" y="258" width="14" height="22"/>
+    <rect x="370" y="258" width="14" height="22"/><rect x="387" y="258" width="14" height="22"/><rect x="404" y="258" width="14" height="22"/><rect x="421" y="258" width="14" height="22"/><rect x="438" y="258" width="14" height="22"/><rect x="455" y="258" width="14" height="22"/><rect x="472" y="258" width="14" height="22"/><rect x="489" y="258" width="14" height="22"/><rect x="506" y="258" width="14" height="22"/><rect x="520" y="258" width="14" height="22"/>
+  </g>
+  <g class="plant">
+    <line x1="121" y1="258" x2="121" y2="238"/><line x1="155" y1="258" x2="155" y2="236"/><line x1="189" y1="258" x2="189" y2="238"/><line x1="223" y1="258" x2="223" y2="236"/><line x1="257" y1="258" x2="257" y2="238"/>
+    <line x1="377" y1="258" x2="377" y2="238"/><line x1="411" y1="258" x2="411" y2="236"/><line x1="445" y1="258" x2="445" y2="238"/><line x1="479" y1="258" x2="479" y2="236"/><line x1="513" y1="258" x2="513" y2="238"/>
+  </g>
+  <line class="cote" x1="96" y1="96" x2="96" y2="296"/>
+  <text class="b" x="102" y="160">2 m</text>
+  <line class="cote" x1="110" y1="316" x2="280" y2="316"/>
+  <text class="b" x="160" y="338">1,20 m</text>
+  <line class="cote" x1="280" y1="316" x2="366" y2="316"/>
+  <text class="b" x="292" y="338">60 cm</text>
+  <text class="s" x="296" y="356">allée</text>
+  <text class="t" x="150" y="54">palmes : environ 3 au m², 50 % de lumière</text>
+  <text class="t" x="330" y="130">écrans de palmes</text>
+  <text class="t" x="330" y="150">côtés est et ouest</text>
+  <path class="trait" d="M454,140 L572,170"/>
+
+  <!-- Plan d'une planche -->
+  <rect class="cadre" x="8" y="372" width="360" height="380" rx="12"/>
+  <text class="titre" x="20" y="400">Une planche vue de dessus</text>
+  <g fill="#3a3a3a">
+    <!-- double rangée 1 -->
+    <g id="dr">
+      <circle cx="60" cy="440" r="8"/><circle cx="60" cy="458" r="8"/><circle cx="60" cy="476" r="8"/><circle cx="60" cy="494" r="8"/><circle cx="60" cy="512" r="8"/><circle cx="60" cy="530" r="8"/><circle cx="60" cy="548" r="8"/><circle cx="60" cy="566" r="8"/><circle cx="60" cy="584" r="8"/><circle cx="60" cy="602" r="8"/>
+      <circle cx="78" cy="440" r="8"/><circle cx="78" cy="458" r="8"/><circle cx="78" cy="476" r="8"/><circle cx="78" cy="494" r="8"/><circle cx="78" cy="512" r="8"/><circle cx="78" cy="530" r="8"/><circle cx="78" cy="548" r="8"/><circle cx="78" cy="566" r="8"/><circle cx="78" cy="584" r="8"/><circle cx="78" cy="602" r="8"/>
+    </g>
+    <use href="#dr" x="56"/>
+    <use href="#dr" x="112"/>
+    <use href="#dr" x="168"/>
+  </g>
+  <rect x="44" y="424" width="234" height="196" fill="none" stroke="#8a6a45" stroke-width="3" stroke-dasharray="8 5"/>
+  <line class="cote" x1="88" y1="632" x2="114" y2="632"/>
+  <text class="b" x="78" y="656">15 cm</text>
+  <line class="cote" x1="290" y1="432" x2="290" y2="610"/>
+  <text class="b" x="296" y="516">1,20 m</text>
+  <text class="t" x="296" y="536">(10 sacs)</text>
+  <text class="t" x="24" y="684">doubles rangées de 10 sachets,</text>
+  <text class="t" x="24" y="704">15 cm entre elles ; 500 sachets</text>
+  <text class="t" x="24" y="724">par planche (10 × 50)</text>
+
+  <!-- Sachet et semis -->
+  <rect class="cadre" x="378" y="372" width="254" height="380" rx="12"/>
+  <text class="titre" x="390" y="400">Le sachet et le semis</text>
+  <g>
+    <path d="M410,440 L470,440 L474,640 L406,640 Z" fill="#3a3a3a"/>
+    <rect x="410" y="440" width="60" height="16" fill="#8b6a45"/>
+    <g fill="#ffffff"><circle cx="420" cy="560" r="2.5"/><circle cx="440" cy="580" r="2.5"/><circle cx="460" cy="560" r="2.5"/><circle cx="430" cy="610" r="2.5"/><circle cx="455" cy="620" r="2.5"/><circle cx="440" cy="540" r="2.5"/></g>
+    <ellipse cx="440" cy="466" rx="7" ry="12" fill="#8a4a6a" stroke="#f7f2e6" stroke-width="2"/>
+    <circle cx="440" cy="476" r="3" fill="#f2e3b0"/>
+  </g>
+  <text class="t" x="396" y="666">gros bout</text>
+  <text class="t" x="396" y="686">en bas, à 1 cm</text>
+  <g>
+    <path d="M530,440 L590,440 L594,640 L526,640 Z" fill="#3a3a3a"/>
+    <rect x="530" y="440" width="60" height="16" fill="#8b6a45"/>
+    <ellipse cx="560" cy="464" rx="13" ry="7" fill="#8a4a6a" stroke="#f7f2e6" stroke-width="2"/>
+  </g>
+  <text class="t" x="528" y="666">ou à plat</text>
+  <text class="t" x="528" y="686">si doute</text>
+  <line class="cote" x1="482" y1="440" x2="482" y2="640"/>
+  <text class="b" x="488" y="520">25</text>
+  <text class="b" x="488" y="540">cm</text>
+  <line class="cote" x1="410" y1="430" x2="470" y2="430"/>
+  <text class="b" x="414" y="424">15 cm</text>
+  <text class="s" x="390" y="726">sachet percé dans</text>
+  <text class="s" x="390" y="744">sa moitié du bas</text>
+</svg>
