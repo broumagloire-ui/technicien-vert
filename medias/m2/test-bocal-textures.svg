@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-label="Schéma du test du bocal pour estimer la texture du sol : dépôt de sable en bas en 1 minute, limon au milieu en quelques heures, argile au-dessus en 1 à 2 jours, et matière organique qui flotte">
+  <style>
+    .t { font: bold 20px sans-serif; fill: #1d271e; }
+    .e { font: bold 16px sans-serif; fill: #1d271e; }
+    .s { font: 14px sans-serif; fill: #5a6556; }
+    .trait { stroke: #5a6556; stroke-width: 1.6; fill: none; }
+  </style>
+  <rect width="640" height="460" fill="#ffffff"/>
+  <text class="t" x="320" y="34" text-anchor="middle">Le test du bocal : lire la texture du sol</text>
+
+  <!-- Couvercle du bocal -->
+  <rect x="115" y="68" width="130" height="22" rx="4" fill="#5a6556"/>
+  <!-- Corps du bocal -->
+  <rect x="90" y="90" width="180" height="320" rx="16" fill="#eef6fb" stroke="#2c3e50" stroke-width="4"/>
+
+  <!-- Eau trouble / claire -->
+  <rect x="94" y="138" width="172" height="104" fill="#cce4f4" opacity="0.65"/>
+
+  <!-- Matière organique flottante -->
+  <rect x="94" y="130" width="172" height="10" fill="#4e3629" opacity="0.85"/>
+  <g fill="#6b4423">
+    <ellipse cx="122" cy="134" rx="10" ry="3"/>
+    <ellipse cx="176" cy="135" rx="14" ry="3"/>
+    <ellipse cx="228" cy="133" rx="12" ry="3"/>
+  </g>
+
+  <!-- Couche Argile -->
+  <rect x="94" y="242" width="172" height="36" fill="#b55239" opacity="0.9"/>
+  <!-- Couche Limon -->
+  <rect x="94" y="278" width="172" height="52" fill="#c9a66b"/>
+  <!-- Couche Sable -->
+  <rect x="94" y="330" width="172" height="76" rx="0" fill="#e5c98b"/>
+  <g fill="#b59457">
+    <circle cx="118" cy="356" r="2.5"/>
+    <circle cx="148" cy="382" r="3"/>
+    <circle cx="185" cy="364" r="2.5"/>
+    <circle cx="225" cy="388" r="3"/>
+    <circle cx="204" cy="348" r="2"/>
+    <circle cx="132" cy="396" r="2.5"/>
+    <circle cx="240" cy="358" r="2"/>
+  </g>
+
+  <!-- Contours intérieurs propres -->
+  <rect x="90" y="90" width="180" height="320" rx="16" fill="none" stroke="#2c3e50" stroke-width="4"/>
+
+  <!-- Séparateurs et étiquettes -->
+  <path class="trait" d="M270,135 L322,120"/>
+  <text class="e" x="330" y="118">Matière organique</text>
+  <text class="s" x="330" y="136">plus légère : flotte à la surface</text>
+
+  <path class="trait" d="M270,190 L322,190"/>
+  <text class="e" x="330" y="188">Eau (aux ¾ du bocal)</text>
+  <text class="s" x="330" y="206">secouer 2 min puis laisser reposer</text>
+
+  <path class="trait" d="M270,260 L322,254"/>
+  <text class="e" x="330" y="252" fill="#b55239">Argile (&lt; 0,002 mm)</text>
+  <text class="s" x="330" y="270">se dépose en 1 à 2 jours</text>
+
+  <path class="trait" d="M270,304 L322,308"/>
+  <text class="e" x="330" y="306" fill="#8e6c32">Limon (0,002 à 0,05 mm)</text>
+  <text class="s" x="330" y="324">se dépose en quelques heures</text>
+
+  <path class="trait" d="M270,368 L322,370"/>
+  <text class="e" x="330" y="368" fill="#7d6122">Sable (0,05 à 2 mm)</text>
+  <text class="s" x="330" y="386">se dépose en 1 minute</text>
+
+  <text class="s" x="320" y="440" text-anchor="middle">Mesure l'épaisseur de chaque couche : sa part dans la hauteur totale donne son %.</text>
+</svg>

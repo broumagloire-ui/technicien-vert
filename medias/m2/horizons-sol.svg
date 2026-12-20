@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-label="Profil vertical d'un sol tropical : litière en surface, horizon A humifère sombre, horizon B rouge ou ocre riche en argile et fer, horizon C roche altérée et roche mère R">
+  <style>
+    .t { font: bold 20px sans-serif; fill: #1d271e; }
+    .e { font: bold 16px sans-serif; fill: #1d271e; }
+    .s { font: 14px sans-serif; fill: #5a6556; }
+    .badge { font: bold 18px sans-serif; fill: #ffffff; }
+    .trait { stroke: #5a6556; stroke-width: 1.5; fill: none; }
+  </style>
+  <rect width="640" height="460" fill="#ffffff"/>
+  <text class="t" x="320" y="34" text-anchor="middle">Les horizons d'un profil de sol tropical</text>
+
+  <!-- Plantes en surface -->
+  <g stroke="#2f6b3a" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M90,82 C88,65 82,58 72,54"/>
+    <path d="M90,82 C94,62 104,55 114,53"/>
+    <path d="M175,82 C172,62 162,56 152,55"/>
+    <path d="M175,82 C180,64 190,54 202,52"/>
+  </g>
+  <!-- Feuilles mortes / litière -->
+  <rect x="40" y="80" width="210" height="22" fill="#8b6b3e"/>
+  <g fill="#a67c52">
+    <ellipse cx="75" cy="90" rx="14" ry="5"/>
+    <ellipse cx="130" cy="92" rx="18" ry="5"/>
+    <ellipse cx="195" cy="89" rx="16" ry="5"/>
+  </g>
+
+  <!-- Horizon A (sombre, fertile, 10-20 cm) -->
+  <rect x="40" y="102" width="210" height="62" fill="#4e3629"/>
+  <!-- Racines dans A -->
+  <g stroke="#c9b29b" stroke-width="2" fill="none">
+    <path d="M90,102 C88,120 78,136 66,154"/>
+    <path d="M90,102 C96,124 108,140 122,158"/>
+    <path d="M175,102 C170,124 156,142 146,158"/>
+    <path d="M175,102 C184,126 198,138 212,155"/>
+  </g>
+
+  <!-- Horizon B (rouge / ocre sous les tropiques) -->
+  <rect x="40" y="164" width="210" height="114" fill="#b55239"/>
+  <g fill="#9e432c" opacity="0.55">
+    <circle cx="80" cy="200" r="6"/>
+    <circle cx="145" cy="230" r="8"/>
+    <circle cx="205" cy="195" r="5"/>
+    <circle cx="110" cy="252" r="7"/>
+  </g>
+
+  <!-- Horizon C (roche altérée qui s'effrite) -->
+  <rect x="40" y="278" width="210" height="78" fill="#c99e67"/>
+  <g fill="#a37c4d" stroke="#7d5c35" stroke-width="1">
+    <polygon points="58,295 88,289 96,312 64,316"/>
+    <polygon points="118,310 156,300 164,328 122,334"/>
+    <polygon points="184,292 222,298 228,322 190,320"/>
+    <polygon points="78,332 108,328 112,348 74,348"/>
+  </g>
+
+  <!-- Roche mère R -->
+  <rect x="40" y="356" width="210" height="62" fill="#6f757a"/>
+  <g stroke="#4f5458" stroke-width="2">
+    <line x1="95" y1="356" x2="108" y2="418"/>
+    <line x1="172" y1="356" x2="160" y2="418"/>
+    <line x1="40" y1="388" x2="250" y2="384"/>
+  </g>
+
+  <!-- Cadre de la coupe -->
+  <rect x="40" y="80" width="210" height="338" fill="none" stroke="#1d271e" stroke-width="2"/>
+
+  <!-- Badges lettres -->
+  <circle cx="272" cy="133" r="14" fill="#4e3629"/>
+  <text class="badge" x="272" y="139" text-anchor="middle">A</text>
+  <circle cx="272" cy="221" r="14" fill="#b55239"/>
+  <text class="badge" x="272" y="227" text-anchor="middle">B</text>
+  <circle cx="272" cy="317" r="14" fill="#b38850"/>
+  <text class="badge" x="272" y="323" text-anchor="middle">C</text>
+  <circle cx="272" cy="387" r="14" fill="#6f757a"/>
+  <text class="badge" x="272" y="393" text-anchor="middle">R</text>
+
+  <!-- Étiquettes à droite -->
+  <line class="trait" x1="252" y1="91" x2="294" y2="91"/>
+  <text class="e" x="302" y="88">Litière (O)</text>
+  <text class="s" x="302" y="105">Feuilles mortes et débris en surface</text>
+
+  <text class="e" x="302" y="131">Horizon A (10 à 20 cm)</text>
+  <text class="s" x="302" y="149">Sombre, riche en humus, racines et vie.</text>
+  <text class="s" x="302" y="165" style="fill:#2f6b3a;font-weight:bold">Couche la plus fertile : à protéger !</text>
+
+  <text class="e" x="302" y="216">Horizon B (souvent rouge / ocre)</text>
+  <text class="s" x="302" y="234">Accumulation d'argile et de fer venu</text>
+  <text class="s" x="302" y="250">d'en haut (bien drainé si rouge).</text>
+
+  <text class="e" x="302" y="314">Horizon C (roche altérée)</text>
+  <text class="s" x="302" y="332">Roche qui se décompose et s'effrite.</text>
+
+  <text class="e" x="302" y="384">Roche mère (R)</text>
+  <text class="s" x="302" y="402">Roche dure et intacte (granite, schiste…)</text>
+
+  <text class="s" x="320" y="444" text-anchor="middle">La coupe verticale qui montre tous ces horizons s'appelle le profil du sol.</text>
+</svg>

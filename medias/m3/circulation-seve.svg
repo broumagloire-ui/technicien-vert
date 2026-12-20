@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="Schéma des deux circuits de sève dans la plante : sève brute montant des racines aux feuilles par le xylème, et sève élaborée distribuant les sucres des feuilles vers tous les organes par le phloème">
+  <style>
+    .t { font: bold 20px sans-serif; fill: #1d271e; }
+    .e { font: bold 16px sans-serif; fill: #1d271e; }
+    .s { font: 14px sans-serif; fill: #5a6556; }
+  </style>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text class="t" x="320" y="34" text-anchor="middle">Deux sèves, deux circuits dans la plante</text>
+
+  <!-- Sol -->
+  <rect x="40" y="330" width="560" height="54" rx="6" fill="#a67c52"/>
+  <line x1="40" y1="330" x2="600" y2="330" stroke="#2f6b3a" stroke-width="3"/>
+
+  <!-- Tige large pour voir les 2 tubes -->
+  <rect x="278" y="138" width="84" height="192" rx="8" fill="#dfe8d8" stroke="#2f6b3a" stroke-width="3"/>
+  <!-- Xylème (au centre, bleu) -->
+  <rect x="294" y="144" width="20" height="180" rx="4" fill="#d4eaf7" stroke="#2980b9" stroke-width="2"/>
+  <!-- Phloème (en périphérie, orange) -->
+  <rect x="328" y="144" width="20" height="180" rx="4" fill="#fce8d2" stroke="#d35400" stroke-width="2"/>
+
+  <!-- Feuillage -->
+  <ellipse cx="320" cy="108" rx="115" ry="44" fill="#7fb86a" stroke="#2f6b3a" stroke-width="3"/>
+  <text class="e" x="320" y="106" text-anchor="middle">Feuilles</text>
+  <text class="s" x="320" y="124" text-anchor="middle" style="fill:#1d271e">transpiration + photosynthèse</text>
+
+  <!-- Racines -->
+  <g stroke="#e8dcc8" stroke-width="3.5" fill="none" stroke-linecap="round">
+    <path d="M304,330 C286,350 258,364 230,374"/>
+    <path d="M320,330 C320,352 320,364 316,376"/>
+    <path d="M336,330 C354,352 384,364 412,374"/>
+  </g>
+
+  <!-- Flèches Sève brute (monte) -->
+  <g stroke="#1b5e91" stroke-width="3" fill="none">
+    <line x1="304" y1="306" x2="304" y2="164"/>
+    <polyline points="297,178 304,164 311,178"/>
+  </g>
+  <!-- Flèches Sève élaborée (descend) -->
+  <g stroke="#c04b00" stroke-width="3" fill="none">
+    <line x1="338" y1="164" x2="338" y2="306"/>
+    <polyline points="331,292 338,306 345,292"/>
+  </g>
+
+  <!-- Transpiration en haut -->
+  <g stroke="#2980b9" stroke-width="2" stroke-dasharray="4,4" fill="none">
+    <path d="M270,66 C262,52 276,48 268,40"/>
+    <path d="M368,66 C360,52 374,48 366,40"/>
+  </g>
+
+  <!-- Légende gauche (Sève brute) -->
+  <rect x="44" y="182" width="210" height="106" rx="8" fill="#eef6fb" stroke="#2980b9" stroke-width="2"/>
+  <text class="e" x="149" y="206" text-anchor="middle" fill="#1b5e91">Sève brute (monte)</text>
+  <text class="s" x="149" y="228" text-anchor="middle">Eau + éléments minéraux</text>
+  <text class="s" x="149" y="246" text-anchor="middle">dans le xylème (au centre / bois)</text>
+  <text class="s" x="149" y="266" text-anchor="middle">tirée par la transpiration</text>
+  <line x1="254" y1="234" x2="294" y2="234" stroke="#2980b9" stroke-width="2"/>
+
+  <!-- Légende droite (Sève élaborée) -->
+  <rect x="386" y="182" width="210" height="106" rx="8" fill="#fdf3e7" stroke="#d35400" stroke-width="2"/>
+  <text class="e" x="491" y="206" text-anchor="middle" fill="#a04000">Sève élaborée (distribue)</text>
+  <text class="s" x="491" y="228" text-anchor="middle">Sucres des feuilles vers tout</text>
+  <text class="s" x="491" y="246" text-anchor="middle">dans le phloème (sous l'écorce)</text>
+  <text class="s" x="491" y="266" text-anchor="middle">nourrit racines, fruits, grains</text>
+  <line x1="348" y1="234" x2="386" y2="234" stroke="#d35400" stroke-width="2"/>
+
+  <text class="s" x="320" y="416" text-anchor="middle">Couper un anneau d'écorce coupe le phloème : les racines ne reçoivent plus de sucres.</text>
+</svg>

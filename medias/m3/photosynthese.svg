@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="Schéma de la photosynthèse : lumière du soleil, CO2 entré par les stomates et eau venue des racines forment des sucres et libèrent de l'oxygène">
+  <style>
+    .t { font: bold 20px sans-serif; fill: #1d271e; }
+    .e { font: bold 16px sans-serif; fill: #1d271e; }
+    .s { font: 14px sans-serif; fill: #5a6556; }
+  </style>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text class="t" x="320" y="34" text-anchor="middle">La photosynthèse : comment la feuille fabrique les sucres</text>
+
+  <!-- Soleil -->
+  <circle cx="110" cy="108" r="34" fill="#f4c542" stroke="#d49b1a" stroke-width="3"/>
+  <g stroke="#d49b1a" stroke-width="3" stroke-linecap="round">
+    <line x1="110" y1="56" x2="110" y2="66"/>
+    <line x1="68" y1="84" x2="76" y2="90"/>
+    <line x1="152" y1="84" x2="144" y2="90"/>
+    <line x1="60" y1="120" x2="70" y2="116"/>
+  </g>
+  <text class="e" x="110" y="164" text-anchor="middle" fill="#a67408">Lumière</text>
+
+  <!-- Rayons vers la feuille -->
+  <g stroke="#d49b1a" stroke-width="3" fill="none" stroke-dasharray="6,5">
+    <path d="M148,118 L244,174"/>
+  </g>
+  <polygon points="246,175 234,174 240,164" fill="#d49b1a"/>
+
+  <!-- Sol -->
+  <rect x="40" y="316" width="560" height="60" rx="6" fill="#a67c52"/>
+  <line x1="40" y1="316" x2="600" y2="316" stroke="#2f6b3a" stroke-width="3"/>
+
+  <!-- Tige et racines -->
+  <rect x="310" y="210" width="20" height="106" fill="#5b9a3c" stroke="#2f6b3a" stroke-width="2"/>
+  <g stroke="#e8dcc8" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M320,316 C308,338 286,354 260,366"/>
+    <path d="M320,316 C332,340 356,356 382,366"/>
+    <path d="M320,316 C318,342 320,356 318,368"/>
+  </g>
+
+  <!-- Grande feuille (usine à sucres) -->
+  <path d="M320,214 C232,208 210,148 320,126 C430,148 408,208 320,214 Z" fill="#7fb86a" stroke="#2f6b3a" stroke-width="3.5"/>
+  <line x1="320" y1="214" x2="320" y2="132" stroke="#2f6b3a" stroke-width="2.5"/>
+  <text class="e" x="320" y="178" text-anchor="middle" fill="#1d271e">Chlorophylle</text>
+  <text class="s" x="320" y="196" text-anchor="middle" fill="#1d271e">(feuille verte)</text>
+
+  <!-- Entrée CO2 -->
+  <path d="M168,236 L252,202" stroke="#5b6a77" stroke-width="3" fill="none"/>
+  <polygon points="256,200 243,200 248,210" fill="#5b6a77"/>
+  <text class="e" x="118" y="240" text-anchor="middle" fill="#3c4a57">CO₂ (air)</text>
+  <text class="s" x="118" y="258" text-anchor="middle">entre par les stomates</text>
+
+  <!-- Montée eau (racines -> feuille) -->
+  <path d="M294,344 L294,232" stroke="#2980b9" stroke-width="3.5" fill="none"/>
+  <polygon points="294,226 287,239 301,239" fill="#2980b9"/>
+  <text class="e" x="234" y="294" text-anchor="middle" fill="#1b5e91">Eau (H₂O)</text>
+  <text class="s" x="234" y="310" text-anchor="middle">du sol</text>
+
+  <!-- Sortie Oxygène -->
+  <path d="M396,158 L470,122" stroke="#27ae60" stroke-width="3.5" fill="none"/>
+  <polygon points="476,119 462,120 468,130" fill="#27ae60"/>
+  <text class="e" x="530" y="114" text-anchor="middle" fill="#1e8449">Oxygène (O₂)</text>
+  <text class="s" x="530" y="132" text-anchor="middle">rejeté dans l'air</text>
+
+  <!-- Sortie Sucres -->
+  <path d="M392,198 L470,224" stroke="#d35400" stroke-width="3.5" fill="none"/>
+  <polygon points="476,226 466,216 462,227" fill="#d35400"/>
+  <text class="e" x="534" y="222" text-anchor="middle" fill="#a04000">Sucres</text>
+  <text class="s" x="534" y="240" text-anchor="middle">vers tiges, grains,</text>
+  <text class="s" x="534" y="256" text-anchor="middle">fruits et tubercules</text>
+
+  <!-- Équation en bas -->
+  <rect x="60" y="390" width="520" height="36" rx="8" fill="#f0f5ee" stroke="#2f6b3a" stroke-width="1.5"/>
+  <text class="e" x="320" y="414" text-anchor="middle" style="font-size:15px">CO₂ + eau + lumière  →  sucres + oxygène</text>
+</svg>
