@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Coupe transversale d'un poulailler tropical bien ventilé : toit débordant double pente, murets bas avec grillage, litière sèche de 5 à 10 cm, mangeoires et abreuvoirs à hauteur du dos">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .h { font-family: sans-serif; font-size: 11.5px; font-weight: 700; fill: #1d271e; }
+      .s { font-family: sans-serif; font-size: 11px; fill: #4e5c4c; }
+      .w { font-family: sans-serif; font-size: 11px; font-weight: 700; fill: #1e5f91; }
+    </style>
+    <marker id="air" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2b84c2"/>
+    </marker>
+  </defs>
+  <rect width="640" height="310" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" class="t">Coupe d'un poulailler tropical bien ventilé</text>
+
+  <!-- Sol extérieur -->
+  <line x1="28" y1="254" x2="612" y2="254" stroke="#8b7355" stroke-width="2"/>
+
+  <!-- Dalle béton surélevée -->
+  <rect x="130" y="242" width="380" height="12" fill="#b7b3a8" stroke="#6c6961" stroke-width="1"/>
+
+  <!-- Litière sèche 5-10 cm -->
+  <rect x="142" y="228" width="356" height="14" fill="#e6cfa0" stroke="#b39356" stroke-width="1"/>
+
+  <!-- Murets bas (gauche et droite) -->
+  <rect x="134" y="182" width="14" height="60" fill="#d3cfc4" stroke="#6c6961" stroke-width="1.2"/>
+  <rect x="492" y="182" width="14" height="60" fill="#d3cfc4" stroke="#6c6961" stroke-width="1.2"/>
+
+  <!-- Grillage (lignes croisées légères) -->
+  <rect x="136" y="114" width="10" height="68" fill="#eaf3ea" stroke="#2f6b3a" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <rect x="494" y="114" width="10" height="68" fill="#eaf3ea" stroke="#2f6b3a" stroke-width="1.2" stroke-dasharray="3,2"/>
+
+  <!-- Toit double pente largement débordant -->
+  <polygon points="320,52 94,126 546,126" fill="#eef1ea" stroke="#2f6b3a" stroke-width="2"/>
+  <line x1="88" y1="128" x2="320" y2="50" stroke="#7d4f28" stroke-width="6" stroke-linecap="round"/>
+  <line x1="552" y1="128" x2="320" y2="50" stroke="#7d4f28" stroke-width="6" stroke-linecap="round"/>
+  <!-- Faîtière d'aération -->
+  <rect x="292" y="42" width="56" height="8" rx="3" fill="#7d4f28"/>
+
+  <!-- Mangeoire & abreuvoir simplifiés (suspendus / sur pied) -->
+  <line x1="230" y1="126" x2="230" y2="196" stroke="#666" stroke-width="1.2"/>
+  <rect x="210" y="196" width="40" height="14" rx="4" fill="#d48c28" stroke="#8a5610" stroke-width="1.2"/>
+  <text x="230" y="220" text-anchor="middle" class="s" font-size="9.5">Mangeoire</text>
+
+  <line x1="400" y1="126" x2="400" y2="196" stroke="#666" stroke-width="1.2"/>
+  <rect x="382" y="196" width="36" height="14" rx="4" fill="#5fa8d3" stroke="#1e5f91" stroke-width="1.2"/>
+  <text x="400" y="220" text-anchor="middle" class="s" font-size="9.5">Abreuvoir</text>
+
+  <!-- Silhouette simple poulet (point de repère dos) -->
+  <ellipse cx="315" cy="212" rx="18" ry="12" fill="#f3f3f3" stroke="#5a6556" stroke-width="1.2"/>
+  <circle cx="330" cy="200" r="6" fill="#f3f3f3" stroke="#5a6556" stroke-width="1.2"/>
+  <line x1="310" y1="224" x2="308" y2="230" stroke="#c88a28" stroke-width="1.5"/>
+  <line x1="320" y1="224" x2="322" y2="230" stroke="#c88a28" stroke-width="1.5"/>
+
+  <!-- Flèches de ventilation naturelle -->
+  <path d="M 60 150 L 185 150" fill="none" stroke="#2b84c2" stroke-width="2" marker-end="url(#air)"/>
+  <path d="M 225 148 Q 320 120 420 148" fill="none" stroke="#2b84c2" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#air)"/>
+  <path d="M 455 150 L 580 150" fill="none" stroke="#2b84c2" stroke-width="2" marker-end="url(#air)"/>
+  <path d="M 320 112 L 320 68" fill="none" stroke="#2b84c2" stroke-width="1.8" marker-end="url(#air)"/>
+
+  <!-- Annotations -->
+  <text x="64" y="138" text-anchor="middle" class="w">Air frais</text>
+  <text x="576" y="138" text-anchor="middle" class="w">Air chaud</text>
+
+  <text x="48" y="92" class="h">Toit débordant</text>
+  <text x="48" y="106" class="s">protège du soleil</text>
+  <text x="48" y="118" class="s">et de la pluie</text>
+
+  <text x="520" y="92" class="h">Grillage haut</text>
+  <text x="520" y="106" class="s">ventilation constante</text>
+
+  <text x="48" y="200" class="h">Muret bas</text>
+  <text x="48" y="214" class="s">évite les courants</text>
+  <text x="48" y="226" class="s">d'air au sol</text>
+
+  <text x="522" y="204" class="h">Litière sèche</text>
+  <text x="522" y="218" class="s">5 à 10 cm (copeaux</text>
+  <text x="522" y="230" class="s">ou balles de riz)</text>
+
+  <text x="320" y="280" text-anchor="middle" class="s">Grand côté orienté Nord–Sud (axe Est–Ouest) pour limiter le soleil sur les longs murs.</text>
+  <text x="320" y="296" text-anchor="middle" class="s">Densité en climat chaud : 8 à 10 poulets de chair / m² en fin de bande • bac désinfectant à l'entrée.</text>
+</svg>

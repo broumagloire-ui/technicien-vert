@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Schéma en coupe d'un sac hermétique triple paroi posé sur palette : grain sec à l'intérieur, deux sacs plastiques fermés séparément, sac extérieur tissé, protection contre l'air et les insectes">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .h { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #1d271e; }
+      .s { font-family: sans-serif; font-size: 11.5px; fill: #4e5c4c; }
+      .b { font-family: sans-serif; font-size: 11.5px; font-weight: 700; fill: #2f6b3a; }
+    </style>
+  </defs>
+  <rect width="640" height="310" fill="#ffffff"/>
+  <text x="320" y="28" text-anchor="middle" class="t">Le sac hermétique triple paroi (sans pesticide)</text>
+
+  <!-- Sol & Palette -->
+  <line x1="60" y1="264" x2="360" y2="264" stroke="#6c6961" stroke-width="2"/>
+  <rect x="92" y="248" width="236" height="10" rx="2" fill="#b38754" stroke="#7d5a32" stroke-width="1.2"/>
+  <rect x="106" y="258" width="18" height="6" fill="#7d5a32"/>
+  <rect x="201" y="258" width="18" height="6" fill="#7d5a32"/>
+  <rect x="296" y="258" width="18" height="6" fill="#7d5a32"/>
+
+  <!-- Sac extérieur (tissé) -->
+  <rect x="118" y="88" width="184" height="160" rx="24" fill="#d9cbb3" stroke="#8b7355" stroke-width="3"/>
+  <!-- Sac 2 (plastique intermédiaire) -->
+  <rect x="129" y="99" width="162" height="138" rx="18" fill="#d8edf8" stroke="#2b84c2" stroke-width="2.5"/>
+  <!-- Sac 1 (plastique intérieur) -->
+  <rect x="140" y="110" width="140" height="116" rx="14" fill="#ffffff" stroke="#1e5f91" stroke-width="2.2"/>
+  <!-- Grains secs à l'intérieur -->
+  <rect x="148" y="122" width="124" height="96" rx="10" fill="#e9c873" stroke="#b38e32" stroke-width="1"/>
+  <circle cx="172" cy="148" r="5" fill="#d1a640"/><circle cx="195" cy="142" r="5" fill="#d1a640"/><circle cx="220" cy="150" r="5" fill="#d1a640"/><circle cx="246" cy="145" r="5" fill="#d1a640"/>
+  <circle cx="168" cy="172" r="5" fill="#d1a640"/><circle cx="190" cy="178" r="5" fill="#d1a640"/><circle cx="215" cy="170" r="5" fill="#d1a640"/><circle cx="242" cy="176" r="5" fill="#d1a640"/>
+  <circle cx="182" cy="198" r="5" fill="#d1a640"/><circle cx="208" cy="196" r="5" fill="#d1a640"/><circle cx="236" cy="198" r="5" fill="#d1a640"/>
+
+  <!-- Liens de fermeture en haut (3 niveaux) -->
+  <path d="M 192 88 L 210 64 L 228 88" fill="#d9cbb3" stroke="#8b7355" stroke-width="2"/>
+  <line x1="196" y1="78" x2="224" y2="78" stroke="#8f2d24" stroke-width="4" stroke-linecap="round"/>
+  <text x="210" y="56" text-anchor="middle" class="h" fill="#8f2d24">Chaque couche fermée séparément</text>
+
+  <!-- Flèches et légendes à droite -->
+  <line x1="274" y1="145" x2="352" y2="108" stroke="#b38e32" stroke-width="1.5"/>
+  <text x="360" y="106" class="h">Grain bien sec et trié</text>
+  <text x="360" y="121" class="s">Sinon risque de moisissures</text>
+
+  <line x1="280" y1="168" x2="352" y2="152" stroke="#1e5f91" stroke-width="1.5"/>
+  <text x="360" y="150" class="h">2 sacs plastiques internes</text>
+  <text x="360" y="165" class="s">Chasser l'air, torsader, replier, attacher</text>
+
+  <line x1="302" y1="196" x2="352" y2="196" stroke="#8b7355" stroke-width="1.5"/>
+  <text x="360" y="194" class="h">Sac extérieur tissé</text>
+  <text x="360" y="209" class="s">Protège les sacs internes des déchirures</text>
+
+  <line x1="328" y1="252" x2="352" y2="244" stroke="#7d5a32" stroke-width="1.5"/>
+  <text x="360" y="241" class="h">Sur palette, loin des murs</text>
+  <text x="360" y="256" class="s">Isole de l'humidité et freine les rats</text>
+
+  <rect x="48" y="276" width="544" height="26" rx="6" fill="#eef4eb"/>
+  <text x="320" y="294" text-anchor="middle" class="b">Principe : sans oxygène, les charançons et bruches meurent naturellement en quelques jours.</text>
+</svg>

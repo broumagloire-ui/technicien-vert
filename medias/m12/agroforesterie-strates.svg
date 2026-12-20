@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Coupe d'un système agroforestier en strates : grands arbres à bois ou ombre légère au-dessus, fruitiers et cacaoyers au milieu, cultures basses et litière au sol, racines profondes remontant l'eau et les éléments">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .h { font-family: sans-serif; font-size: 11.5px; font-weight: 700; fill: #1d271e; }
+      .s { font-family: sans-serif; font-size: 10.5px; fill: #4e5c4c; }
+    </style>
+  </defs>
+  <rect width="640" height="310" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" class="t">Les strates d'un système agroforestier</text>
+
+  <!-- Fond ciel & sol -->
+  <rect x="28" y="42" width="416" height="176" rx="8" fill="#f2f7fc"/>
+  <rect x="28" y="218" width="416" height="68" rx="4" fill="#c9a578"/>
+  <rect x="28" y="214" width="416" height="10" fill="#7d5a32"/>
+
+  <!-- Grand arbre (strate haute) -->
+  <rect x="114" y="96" width="16" height="122" fill="#6f4d2d"/>
+  <ellipse cx="122" cy="84" rx="68" ry="32" fill="#2f6b3a" opacity="0.88"/>
+  <path d="M 122 218 Q 100 248 76 274 M 122 218 Q 124 252 130 278 M 122 218 Q 146 246 168 272" fill="none" stroke="#5e4024" stroke-width="2.5"/>
+
+  <!-- Cacaoyer / fruitier (strate moyenne) -->
+  <rect x="252" y="152" width="10" height="64" fill="#7d5a32"/>
+  <ellipse cx="257" cy="144" rx="42" ry="24" fill="#5b9b49"/>
+  <path d="M 257 216 Q 240 236 226 246 M 257 216 Q 272 234 286 244" fill="none" stroke="#5e4024" stroke-width="1.8"/>
+
+  <!-- Autre arbre (légumineuse / fruitier) -->
+  <rect x="358" y="124" width="12" height="92" fill="#6f4d2d"/>
+  <ellipse cx="364" cy="116" rx="46" ry="26" fill="#3c7f41" opacity="0.9"/>
+  <path d="M 364 216 Q 344 242 332 268 M 364 216 Q 382 244 398 266" fill="none" stroke="#5e4024" stroke-width="2"/>
+
+  <!-- Cultures basses (strate basse) -->
+  <ellipse cx="192" cy="206" rx="22" ry="10" fill="#89c169"/>
+  <ellipse cx="312" cy="206" rx="22" ry="10" fill="#89c169"/>
+
+  <!-- Légendes à droite -->
+  <line x1="190" y1="84" x2="454" y2="74" stroke="#2f6b3a" stroke-width="1.3"/>
+  <text x="460" y="71" class="h">Strate haute (ombre légère)</text>
+  <text x="460" y="85" class="s">Bois d'œuvre, microclimat plus frais,</text>
+  <text x="460" y="97" class="s">brise-vent et stockage de carbone</text>
+
+  <line x1="299" y1="144" x2="454" y2="132" stroke="#5b9b49" stroke-width="1.3"/>
+  <text x="460" y="130" class="h">Strate moyenne</text>
+  <text x="460" y="144" class="s">Cacaoyers, caféiers, fruitiers</text>
+  <text x="460" y="156" class="s">(avocatier, agrumes, karité…)</text>
+
+  <line x1="334" y1="206" x2="454" y2="192" stroke="#7fb86a" stroke-width="1.3"/>
+  <text x="460" y="190" class="h">Strate basse &amp; litière</text>
+  <text x="460" y="204" class="s">Feuilles mortes qui protègent le sol</text>
+  <text x="460" y="216" class="s">et limitent l'érosion et les herbes</text>
+
+  <line x1="398" y1="258" x2="454" y2="254" stroke="#5e4024" stroke-width="1.3"/>
+  <text x="460" y="251" class="h">Racines profondes</text>
+  <text x="460" y="265" class="s">Remontent l'eau et les minéraux ;</text>
+  <text x="460" y="277" class="s">les légumineuses fixent l'azote</text>
+
+  <text x="236" y="302" text-anchor="middle" class="s">En évitant les espèces hôtes de maladies (ex. swollen shoot près du cacao), les strates se complètent.</text>
+</svg>

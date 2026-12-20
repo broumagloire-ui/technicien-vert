@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="L'arbre à problèmes illustré sur le maïs : les branches représentent les conséquences, le tronc le problème principal, et les racines les causes sur lesquelles agir">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .h { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #1d271e; }
+      .s { font-family: sans-serif; font-size: 11px; fill: #4e5c4c; }
+      .w { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="640" height="310" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" class="t">L'arbre à problèmes (exemple : maïs)</text>
+
+  <!-- Branches / Conséquences (haut) -->
+  <path d="M 320 128 L 130 96 M 320 128 L 320 88 M 320 128 L 510 96" fill="none" stroke="#5b9b49" stroke-width="4" stroke-linecap="round"/>
+  <rect x="44" y="48" width="166" height="44" rx="10" fill="#eaf3e6" stroke="#5b9b49" stroke-width="1.8"/>
+  <text x="127" y="68" text-anchor="middle" class="h">Soudure difficile</text>
+  <text x="127" y="83" text-anchor="middle" class="s">réserves insuffisantes</text>
+
+  <rect x="237" y="44" width="166" height="44" rx="10" fill="#eaf3e6" stroke="#5b9b49" stroke-width="1.8"/>
+  <text x="320" y="64" text-anchor="middle" class="h">Revenus faibles</text>
+  <text x="320" y="79" text-anchor="middle" class="s">moins d'investissements</text>
+
+  <rect x="430" y="48" width="166" height="44" rx="10" fill="#eaf3e6" stroke="#5b9b49" stroke-width="1.8"/>
+  <text x="513" y="68" text-anchor="middle" class="h">Départ des jeunes</text>
+  <text x="513" y="83" text-anchor="middle" class="s">exode rural</text>
+
+  <!-- Tronc / Problème principal -->
+  <rect x="190" y="128" width="260" height="48" rx="10" fill="#8f2d24"/>
+  <text x="320" y="150" text-anchor="middle" class="w">PROBLÈME PRINCIPAL</text>
+  <text x="320" y="166" text-anchor="middle" class="s" fill="#fcebe9">Rendements de maïs faibles</text>
+
+  <!-- Ligne du sol -->
+  <line x1="28" y1="196" x2="612" y2="196" stroke="#7d5a32" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="42" y="190" class="s" font-size="10">Surface du sol</text>
+
+  <!-- Racines / Causes -->
+  <path d="M 320 176 L 130 228 M 320 176 L 320 228 M 320 176 L 510 228" fill="none" stroke="#8b7355" stroke-width="4" stroke-linecap="round"/>
+
+  <rect x="44" y="228" width="166" height="48" rx="10" fill="#f8f2e8" stroke="#8b7355" stroke-width="1.8"/>
+  <text x="127" y="248" text-anchor="middle" class="h">Semis tardif</text>
+  <text x="127" y="264" text-anchor="middle" class="s">manque de main-d'œuvre</text>
+
+  <rect x="237" y="228" width="166" height="48" rx="10" fill="#f8f2e8" stroke="#8b7355" stroke-width="1.8"/>
+  <text x="320" y="248" text-anchor="middle" class="h">Sol épuisé</text>
+  <text x="320" y="264" text-anchor="middle" class="s">pas de compost / crédit engrais</text>
+
+  <rect x="430" y="228" width="166" height="48" rx="10" fill="#f8f2e8" stroke="#8b7355" stroke-width="1.8"/>
+  <text x="513" y="248" text-anchor="middle" class="h">Chenille légionnaire</text>
+  <text x="513" y="264" text-anchor="middle" class="s">surveillance insuffisante</text>
+
+  <!-- Étiquettes gauche -->
+  <text x="320" y="298" text-anchor="middle" class="s">On transforme les racines (causes) en actions concrètes dans le plan d'action avec le groupe.</text>
+</svg>
