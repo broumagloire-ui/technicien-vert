@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Schéma d'une butte d'igname : semenceau planté sous paillage, tuteur de 2 m pour la tige grimpante, tubercule qui grossit dans la terre meuble et double récolte des ignames précoces">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .h { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #1d271e; }
+      .s { font-family: sans-serif; font-size: 11px; fill: #4e5c4c; }
+    </style>
+  </defs>
+  <rect width="640" height="310" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" class="t">Conduite de l'igname sur butte (1 m × 1 m)</text>
+
+  <!-- Sol plat -->
+  <rect x="28" y="226" width="380" height="54" fill="#c9a578"/>
+  <line x1="28" y1="226" x2="408" y2="226" stroke="#7d5a32" stroke-width="2"/>
+
+  <!-- Butte meuble -->
+  <path d="M 88 226 Q 118 148 214 148 Q 310 148 340 226 Z" fill="#b48959" stroke="#7d5a32" stroke-width="2"/>
+
+  <!-- Paillage au sommet (chapeau d'herbes sèches) -->
+  <path d="M 164 156 Q 214 134 264 156 Q 214 148 164 156 Z" fill="#e6cfa0" stroke="#b39356" stroke-width="1.5"/>
+
+  <!-- Tuteur 2 m -->
+  <rect x="210" y="54" width="8" height="100" rx="2" fill="#6f4d2d"/>
+  <!-- Tige grimpante et feuilles -->
+  <path d="M 214 146 Q 226 128 206 112 Q 198 94 222 80 Q 228 66 214 58" fill="none" stroke="#2f6b3a" stroke-width="3"/>
+  <ellipse cx="198" cy="112" rx="12" ry="6" transform="rotate(-25 198 112)" fill="#5b9b49"/>
+  <ellipse cx="230" cy="100" rx="12" ry="6" transform="rotate(20 230 100)" fill="#3c7f41"/>
+  <ellipse cx="202" cy="82" rx="12" ry="6" transform="rotate(-20 202 82)" fill="#5b9b49"/>
+  <ellipse cx="230" cy="70" rx="11" ry="5.5" transform="rotate(25 230 70)" fill="#2f6b3a"/>
+
+  <!-- Semenceau & tubercule -->
+  <ellipse cx="214" cy="168" rx="18" ry="10" fill="#8f6b43" stroke="#5e4024" stroke-width="1.5"/>
+  <path d="M 214 178 Q 204 202 208 218 Q 214 228 224 216 Q 228 198 214 178 Z" fill="#d9b482" stroke="#7d5a32" stroke-width="1.8"/>
+
+  <!-- Cotation largeur 1 m -->
+  <line x1="88" y1="246" x2="340" y2="246" stroke="#2f6b3a" stroke-width="1.8"/>
+  <line x1="88" y1="240" x2="88" y2="252" stroke="#2f6b3a" stroke-width="1.8"/>
+  <line x1="340" y1="240" x2="340" y2="252" stroke="#2f6b3a" stroke-width="1.8"/>
+  <text x="214" y="264" text-anchor="middle" class="h" fill="#1d4425">≈ 1 m × 1 m (10 000 buttes / ha)</text>
+
+  <!-- Annotations à droite -->
+  <line x1="218" y1="68" x2="416" y2="68" stroke="#6f4d2d" stroke-width="1.3"/>
+  <text x="424" y="65" class="h">Tuteur (~2 m)</text>
+  <text x="424" y="80" class="s">Feuilles au soleil = meilleur</text>
+  <text x="424" y="93" class="s">rendement, moins de maladies</text>
+
+  <line x1="264" y1="146" x2="416" y2="132" stroke="#b39356" stroke-width="1.3"/>
+  <text x="424" y="130" class="h">Paillage au sommet</text>
+  <text x="424" y="145" class="s">Protège le semenceau de la</text>
+  <text x="424" y="158" class="s">chaleur et garde l'humidité</text>
+
+  <line x1="232" y1="168" x2="416" y2="188" stroke="#5e4024" stroke-width="1.3"/>
+  <text x="424" y="186" class="h">Semenceau sain</text>
+  <text x="424" y="201" class="s">Traité à la cendre, sans nématodes</text>
+
+  <line x1="224" y1="208" x2="416" y2="236" stroke="#7d5a32" stroke-width="1.3"/>
+  <text x="424" y="233" class="h">Double récolte (précoces)</text>
+  <text x="424" y="248" class="s">1re récolte vers 5–6 mois sans</text>
+  <text x="424" y="261" class="s">blesser tige ni racines</text>
+
+  <text x="320" y="296" text-anchor="middle" class="s">La technique des mini-fragments (25–50 g) multiplie vite les semenceaux sans gaspiller la récolte.</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Plantation des boutures de manioc : bouture saine de 20 à 25 cm avec 5 à 7 nœuds, enfoncée aux deux tiers, bourgeons orientés vers le haut, en position inclinée ou verticale">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .h { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #1d271e; }
+      .s { font-family: sans-serif; font-size: 11px; fill: #4e5c4c; }
+      .b { font-family: sans-serif; font-size: 11.5px; font-weight: 700; fill: #2f6b3a; }
+    </style>
+  </defs>
+  <rect width="640" height="300" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" class="t">Choisir et planter une bouture de manioc (1 m × 1 m)</text>
+
+  <!-- Carte 1 : La bouture idéale -->
+  <rect x="30" y="48" width="186" height="202" rx="10" fill="#f6f9f4" stroke="#c8d6c2" stroke-width="1.5"/>
+  <text x="123" y="70" text-anchor="middle" class="h">1. Bouture saine</text>
+  <!-- Tige avec 6 nœuds -->
+  <rect x="114" y="88" width="18" height="114" rx="4" fill="#9c7a4c" stroke="#5e4024" stroke-width="1.5"/>
+  <circle cx="123" cy="100" r="3" fill="#2f6b3a"/><circle cx="123" cy="118" r="3" fill="#2f6b3a"/>
+  <circle cx="123" cy="136" r="3" fill="#2f6b3a"/><circle cx="123" cy="154" r="3" fill="#2f6b3a"/>
+  <circle cx="123" cy="172" r="3" fill="#2f6b3a"/><circle cx="123" cy="190" r="3" fill="#2f6b3a"/>
+  <!-- Flèche haut bourgeons -->
+  <path d="M 96 122 L 96 92" stroke="#2f6b3a" stroke-width="2"/>
+  <polygon points="96,86 91,96 101,96" fill="#2f6b3a"/>
+  <text x="90" y="140" text-anchor="end" class="s" font-size="10">Bourgeons</text>
+  <text x="90" y="152" text-anchor="end" class="s" font-size="10">vers le haut</text>
+  <text x="142" y="142" class="s" font-size="10">20 à 25 cm</text>
+  <text x="142" y="155" class="s" font-size="10">5 à 7 nœuds</text>
+  <text x="123" y="224" text-anchor="middle" class="s">Pied sain sans mosaïque</text>
+  <text x="123" y="238" text-anchor="middle" class="s">âgé de 8 mois ou plus</text>
+
+  <!-- Carte 2 : Plantation inclinée -->
+  <rect x="230" y="48" width="186" height="202" rx="10" fill="#f6f9f4" stroke="#c8d6c2" stroke-width="1.5"/>
+  <text x="323" y="70" text-anchor="middle" class="h">2. Position inclinée</text>
+  <!-- Sol -->
+  <rect x="242" y="152" width="162" height="58" fill="#c9a578"/>
+  <line x1="242" y1="152" x2="404" y2="152" stroke="#7d5a32" stroke-width="2"/>
+  <!-- Bouture inclinée -->
+  <g transform="translate(324,152) rotate(35)">
+    <rect x="-8" y="-36" width="16" height="96" rx="4" fill="#9c7a4c" stroke="#5e4024" stroke-width="1.5"/>
+  </g>
+  <ellipse cx="348" cy="116" rx="10" ry="5" transform="rotate(-25 348 116)" fill="#5b9b49"/>
+  <ellipse cx="358" cy="126" rx="9" ry="4.5" transform="rotate(15 358 126)" fill="#2f6b3a"/>
+  <text x="323" y="226" text-anchor="middle" class="b">2/3 enterrés, 1/3 dehors</text>
+  <text x="323" y="240" text-anchor="middle" class="s">Récolte facilitée</text>
+
+  <!-- Carte 3 : Plantation verticale -->
+  <rect x="430" y="48" width="180" height="202" rx="10" fill="#f6f9f4" stroke="#c8d6c2" stroke-width="1.5"/>
+  <text x="520" y="70" text-anchor="middle" class="h">3. Position verticale</text>
+  <!-- Sol -->
+  <rect x="442" y="152" width="156" height="58" fill="#c9a578"/>
+  <line x1="442" y1="152" x2="598" y2="152" stroke="#7d5a32" stroke-width="2"/>
+  <!-- Bouture verticale -->
+  <rect x="512" y="114" width="16" height="90" rx="4" fill="#9c7a4c" stroke="#5e4024" stroke-width="1.5"/>
+  <ellipse cx="506" cy="108" rx="10" ry="5" transform="rotate(-30 506 108)" fill="#5b9b49"/>
+  <ellipse cx="534" cy="108" rx="10" ry="5" transform="rotate(30 534 108)" fill="#2f6b3a"/>
+  <text x="520" y="226" text-anchor="middle" class="b">2/3 enterrés, 1/3 dehors</text>
+  <text x="520" y="240" text-anchor="middle" class="s">Sur sol meuble ou sec</text>
+
+  <text x="320" y="280" text-anchor="middle" class="s">Ne jamais planter à l'envers (bourgeons vers le bas) • désherber les 3 premiers mois • remplacer les manquants à 3–4 semaines.</text>
+</svg>

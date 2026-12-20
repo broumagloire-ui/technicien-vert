@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Aménagement et entretien d'une plantation d'anacardiers : écartement de 7 à 10 m, couronne aérée, bande pare-feu de terre nue autour de la parcelle, séchage des noix sur bâche">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .h { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #1d271e; }
+      .s { font-family: sans-serif; font-size: 11px; fill: #4e5c4c; }
+      .f { font-family: sans-serif; font-size: 11px; font-weight: 700; fill: #8f2d24; }
+    </style>
+  </defs>
+  <rect width="640" height="310" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" class="t">Planter et protéger l'anacardier (vue de dessus)</text>
+
+  <!-- Brousse / risque feu à l'extérieur -->
+  <rect x="28" y="46" width="388" height="226" rx="10" fill="#f7e8d8" stroke="#d48c28" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="222" y="64" text-anchor="middle" class="f">Bande pare-feu de terre nue (plusieurs mètres, avant la saison sèche)</text>
+
+  <!-- Intérieur parcelle propre -->
+  <rect x="64" y="76" width="316" height="166" rx="8" fill="#f2f7ee" stroke="#2f6b3a" stroke-width="1.8"/>
+
+  <!-- 4 arbres adultes bien espacés (couronnes ne se touchent pas) -->
+  <circle cx="144" cy="126" r="34" fill="#5b9b49" opacity="0.88" stroke="#2f6b3a" stroke-width="2"/>
+  <circle cx="300" cy="126" r="34" fill="#5b9b49" opacity="0.88" stroke="#2f6b3a" stroke-width="2"/>
+  <circle cx="144" cy="204" r="30" fill="#5b9b49" opacity="0.88" stroke="#2f6b3a" stroke-width="2"/>
+  <circle cx="300" cy="204" r="30" fill="#5b9b49" opacity="0.88" stroke="#2f6b3a" stroke-width="2"/>
+  <circle cx="144" cy="126" r="5" fill="#6f4d2d"/><circle cx="300" cy="126" r="5" fill="#6f4d2d"/>
+  <circle cx="144" cy="204" r="5" fill="#6f4d2d"/><circle cx="300" cy="204" r="5" fill="#6f4d2d"/>
+
+  <!-- Cotation écartement 7 à 10 m -->
+  <line x1="144" y1="88" x2="300" y2="88" stroke="#1d4425" stroke-width="1.8"/>
+  <line x1="144" y1="83" x2="144" y2="93" stroke="#1d4425" stroke-width="1.8"/>
+  <line x1="300" y1="83" x2="300" y2="93" stroke="#1d4425" stroke-width="1.8"/>
+  <text x="222" y="103" text-anchor="middle" class="h" fill="#1d4425">7×7 m à 10×10 m</text>
+
+  <!-- Panneau de droite : 3 règles clés -->
+  <rect x="434" y="46" width="180" height="72" rx="8" fill="#f8f2e8" stroke="#8b7355" stroke-width="1.5"/>
+  <text x="448" y="68" class="h">Éclaircie &amp; taille</text>
+  <text x="448" y="84" class="s">Les couronnes doivent</text>
+  <text x="448" y="98" class="s">recevoir le plein soleil</text>
+  <text x="448" y="111" class="s">sans se toucher.</text>
+
+  <rect x="434" y="128" width="180" height="72" rx="8" fill="#fdf1ef" stroke="#c85a4b" stroke-width="1.5"/>
+  <text x="448" y="150" class="f">Récolte au sol</text>
+  <text x="448" y="166" class="s">Ramasser tous les 2–3 j.</text>
+  <text x="448" y="180" class="s">Séparer la noix de la</text>
+  <text x="448" y="193" class="s">pomme tout de suite.</text>
+
+  <rect x="434" y="210" width="180" height="62" rx="8" fill="#eef4eb" stroke="#2f6b3a" stroke-width="1.5"/>
+  <text x="448" y="232" class="h" fill="#1d4425">Séchage &amp; stockage</text>
+  <text x="448" y="248" class="s">2–3 j au soleil sur bâche,</text>
+  <text x="448" y="261" class="s">puis sacs de jute sur palette.</text>
+
+  <text x="320" y="296" text-anchor="middle" class="s">Les premières années, associer arachide, niébé ou maïs entre les lignes en gardant un cercle propre autour des arbres.</text>
+</svg>

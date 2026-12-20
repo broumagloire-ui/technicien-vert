@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Œilletonnage du bananier plantain : on conserve un seul rejet baïonnette vigoureux pour prendre la relève du pied-mère et on supprime les autres rejets à ras du sol">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .h { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #1d271e; }
+      .s { font-family: sans-serif; font-size: 11px; fill: #4e5c4c; }
+      .ok { font-family: sans-serif; font-size: 11.5px; font-weight: 700; fill: #2f6b3a; }
+      .no { font-family: sans-serif; font-size: 11.5px; font-weight: 700; fill: #8f2d24; }
+    </style>
+  </defs>
+  <rect width="640" height="310" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" class="t">L'œilletonnage du bananier plantain (3 m × 2 m)</text>
+
+  <!-- Sol & bulbe -->
+  <rect x="44" y="218" width="380" height="62" rx="4" fill="#c9a578"/>
+  <line x1="44" y1="218" x2="424" y2="218" stroke="#7d5a32" stroke-width="2"/>
+  <ellipse cx="220" cy="236" rx="76" ry="20" fill="#9e7442" stroke="#5e4024" stroke-width="2"/>
+
+  <!-- Pied-mère -->
+  <rect x="202" y="106" width="36" height="114" rx="8" fill="#5b9b49" stroke="#2f6b3a" stroke-width="2"/>
+  <!-- Feuilles pied-mère -->
+  <path d="M 220 112 Q 160 72 110 100 Q 158 106 220 116 Z" fill="#3c7f41"/>
+  <path d="M 220 112 Q 280 72 330 100 Q 282 106 220 116 Z" fill="#2f6b3a"/>
+  <!-- Régime simplifié -->
+  <path d="M 220 106 Q 248 92 256 122" fill="none" stroke="#2f6b3a" stroke-width="4"/>
+  <ellipse cx="256" cy="142" rx="16" ry="26" fill="#d4b33c" stroke="#8a721a" stroke-width="1.5"/>
+
+  <!-- Rejet gardé (droite, baïonnette vigoureux) -->
+  <rect x="278" y="162" width="18" height="62" rx="5" fill="#7fb86a" stroke="#2f6b3a" stroke-width="2"/>
+  <path d="M 287 162 L 296 130 L 310 154 Z" fill="#2f6b3a"/>
+  <circle cx="308" cy="166" r="11" fill="#2f6b3a"/>
+  <text x="308" y="170" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">✓</text>
+
+  <!-- Rejets coupés (gauche, à supprimer) -->
+  <rect x="148" y="196" width="14" height="24" rx="3" fill="#b7d2ac" stroke="#8f2d24" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="174" y="192" width="14" height="28" rx="3" fill="#b7d2ac" stroke="#8f2d24" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="142" y1="210" x2="196" y2="210" stroke="#8f2d24" stroke-width="2.5"/>
+  <circle cx="164" cy="176" r="11" fill="#8f2d24"/>
+  <text x="164" y="180" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">×</text>
+
+  <!-- Hauban (perche de soutien) -->
+  <line x1="256" y1="126" x2="368" y2="218" stroke="#7d5a32" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Légendes à droite -->
+  <text x="444" y="72" class="h">Pied-mère (1 seul régime)</text>
+  <text x="444" y="87" class="s">Soutenir le régime lourd</text>
+  <text x="444" y="100" class="s">avec un hauban ou une perche</text>
+
+  <text x="444" y="138" class="ok">✓ 1 rejet baïonnette gardé</text>
+  <text x="444" y="153" class="s">Vigoureux, bien placé : il prend</text>
+  <text x="444" y="166" class="s">la relève après la récolte</text>
+
+  <text x="444" y="204" class="no">× Autres rejets supprimés</text>
+  <text x="444" y="219" class="s">Coupés à ras du sol pour éviter</text>
+  <text x="444" y="232" class="s">la concurrence en eau et potasse</text>
+
+  <text x="320" y="296" text-anchor="middle" class="s">Après la récolte, on abat le pseudo-tronc et on le découpe en paillis autour de la souche.</text>
+</svg>
