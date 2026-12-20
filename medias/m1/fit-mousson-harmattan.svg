@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Coupe simplifiée du front intertropical (FIT) : la mousson humide glisse sous l'harmattan sec, les fortes pluies tombent entre 300 et 1000 km au sud du FIT">
+  <style>
+    .t { font: bold 20px sans-serif; fill: #1d271e; }
+    .s { font: 16px sans-serif; fill: #5a6556; }
+    .b { font: bold 15px sans-serif; fill: #1d271e; }
+    .blanc { font: bold 16px sans-serif; fill: #ffffff; }
+    .trait { stroke: #5a6556; stroke-width: 1.5; fill: none; }
+  </style>
+  <rect width="640" height="420" fill="#ffffff"/>
+  <text class="t" x="320" y="34" text-anchor="middle">Coupe simplifiée du front intertropical (FIT)</text>
+
+  <!-- Ciel / fond -->
+  <rect x="30" y="60" width="580" height="250" rx="8" fill="#f4f8fb" stroke="#d0dbe3" stroke-width="1.5"/>
+
+  <!-- Harmattan (nord, sec, chaud, léger -> passe au-dessus) -->
+  <path d="M350,60 L610,60 L610,310 L430,310 C400,250 370,190 250,150 L350,60 Z" fill="#f6e3c2" opacity="0.88"/>
+  <!-- Mousson (sud, humide, plus fraîche, plus lourde -> glisse en coin dessous) -->
+  <path d="M30,140 C190,145 340,185 430,310 L30,310 Z" fill="#b7daf0" opacity="0.92"/>
+
+  <!-- Ligne du front (séparation oblique) -->
+  <path d="M235,148 C315,172 385,228 430,310" stroke="#c0392b" stroke-width="4" fill="none" stroke-dasharray="10,6"/>
+
+  <!-- Nuages épais (zone de pluie, loin au sud du FIT) -->
+  <g fill="#5b7a94">
+    <ellipse cx="135" cy="118" rx="46" ry="26"/>
+    <ellipse cx="178" cy="108" rx="44" ry="30"/>
+    <ellipse cx="218" cy="120" rx="34" ry="22"/>
+    <ellipse cx="105" cy="128" rx="28" ry="18"/>
+  </g>
+  <!-- Petits nuages fins près du FIT -->
+  <g fill="#9db4c6">
+    <ellipse cx="305" cy="158" rx="28" ry="12"/>
+    <ellipse cx="332" cy="162" rx="20" ry="10"/>
+  </g>
+
+  <!-- Pluie (zone de fortes pluies) -->
+  <g stroke="#2980b9" stroke-width="2.5" stroke-linecap="round">
+    <line x1="115" y1="152" x2="105" y2="188"/>
+    <line x1="140" y1="154" x2="130" y2="194"/>
+    <line x1="165" y1="152" x2="155" y2="190"/>
+    <line x1="190" y1="154" x2="180" y2="194"/>
+    <line x1="215" y1="152" x2="205" y2="188"/>
+    <line x1="125" y1="205" x2="115" y2="242"/>
+    <line x1="155" y1="208" x2="145" y2="246"/>
+    <line x1="185" y1="205" x2="175" y2="242"/>
+    <line x1="208" y1="212" x2="198" y2="248"/>
+  </g>
+
+  <!-- Flèches de vent -->
+  <g stroke="#1b5e91" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55,270 L185,270"/>
+    <polyline points="172,261 186,270 172,279"/>
+  </g>
+  <g stroke="#b06d1a" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M580,120 L460,120"/>
+    <polyline points="474,111 460,120 474,129"/>
+  </g>
+
+  <!-- Sol -->
+  <rect x="30" y="310" width="580" height="24" fill="#6f7d3c"/>
+  <rect x="30" y="310" width="120" height="24" fill="#2e86c1"/>
+  <text class="blanc" x="90" y="327" text-anchor="middle" style="font-size:13px">Océan</text>
+  <text class="blanc" x="340" y="327" text-anchor="middle" style="font-size:13px">Continent (Afrique tropicale)</text>
+  <text class="blanc" x="560" y="327" text-anchor="middle" style="font-size:13px">Sahara</text>
+
+  <!-- Étiquettes -->
+  <text class="b" x="62" y="255" fill="#1b5e91">Mousson (humide)</text>
+  <text class="s" x="62" y="294">plus lourde : glisse dessous</text>
+
+  <text class="b" x="458" y="102" fill="#8e5210">Harmattan (sec)</text>
+  <text class="s" x="445" y="144">chaud et poussiéreux</text>
+
+  <!-- Marqueur FIT au sol -->
+  <circle cx="430" cy="310" r="8" fill="#c0392b" stroke="#ffffff" stroke-width="2"/>
+  <text class="b" x="430" y="358" text-anchor="middle" fill="#c0392b">FIT au sol</text>
+  <text class="s" x="430" y="376" text-anchor="middle">(peu de pluie juste ici)</text>
+
+  <!-- Acoolade / distance 300-1000 km -->
+  <line x1="160" y1="350" x2="418" y2="350" stroke="#2f6b3a" stroke-width="2.5"/>
+  <line x1="160" y1="342" x2="160" y2="358" stroke="#2f6b3a" stroke-width="2.5"/>
+  <line x1="418" y1="342" x2="418" y2="358" stroke="#2f6b3a" stroke-width="2.5"/>
+  <text class="b" x="289" y="374" text-anchor="middle" fill="#2f6b3a">300 à 1 000 km au sud du FIT</text>
+  <text class="s" x="289" y="395" text-anchor="middle">Grande zone de pluies et d'orages</text>
+
+  <!-- Repères Sud / Nord -->
+  <text class="b" x="40" y="408">← SUD</text>
+  <text class="b" x="530" y="408">NORD →</text>
+</svg>

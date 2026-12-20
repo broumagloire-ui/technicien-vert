@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Schéma d'un pluviomètre artisanal fait avec une bouteille en plastique de 1,5 L : goulot retourné en entonnoir, fond rempli jusqu'au trait zéro, et règle graduée en millimètres">
+  <style>
+    .t { font: bold 20px sans-serif; fill: #1d271e; }
+    .e { font: bold 17px sans-serif; fill: #1d271e; }
+    .s { font: 15px sans-serif; fill: #5a6556; }
+    .trait { stroke: #5a6556; stroke-width: 1.8; fill: none; }
+  </style>
+  <rect width="640" height="480" fill="#ffffff"/>
+  <text class="t" x="320" y="34" text-anchor="middle">Fabriquer son pluviomètre (bouteille de 1,5 L)</text>
+
+  <!-- Sol dégagé -->
+  <rect x="40" y="410" width="560" height="24" rx="4" fill="#8b7355"/>
+  <!-- Pierres de calage -->
+  <ellipse cx="145" cy="404" rx="28" ry="14" fill="#7d847d" stroke="#4f564f" stroke-width="2"/>
+  <ellipse cx="295" cy="404" rx="28" ry="14" fill="#7d847d" stroke="#4f564f" stroke-width="2"/>
+
+  <!-- Corps de la bouteille (parois droites) -->
+  <rect x="160" y="130" width="120" height="280" rx="6" fill="#eef6fb" stroke="#2c3e50" stroke-width="3.5"/>
+
+  <!-- Eau de fond jusqu'au trait zéro -->
+  <rect x="162" y="362" width="116" height="46" fill="#7fb8e0" opacity="0.65"/>
+  <!-- Bosses du fond -->
+  <path d="M162,408 Q182,386 202,408 Q220,386 238,408 Q258,386 278,408" fill="none" stroke="#2c3e50" stroke-width="2"/>
+
+  <!-- Eau de pluie mesurée (entre 0 et 20 mm) -->
+  <rect x="162" y="302" width="116" height="60" fill="#2e86c1" opacity="0.72"/>
+
+  <!-- Ligne zéro -->
+  <line x1="154" y1="362" x2="292" y2="362" stroke="#c0392b" stroke-width="3"/>
+
+  <!-- Entonnoir (haut de bouteille retourné) -->
+  <path d="M160,130 L205,212 L205,232 L235,232 L235,212 L280,130 Z" fill="#d9edf7" stroke="#2c3e50" stroke-width="3"/>
+
+  <!-- Gouttes de pluie -->
+  <g stroke="#2980b9" stroke-width="2.5" stroke-linecap="round">
+    <line x1="190" y1="74" x2="190" y2="104"/>
+    <line x1="220" y1="62" x2="220" y2="96"/>
+    <line x1="250" y1="78" x2="250" y2="108"/>
+  </g>
+
+  <!-- Règle graduée collée sur le côté -->
+  <rect x="282" y="212" width="22" height="150" fill="#f7dc6f" stroke="#7d6608" stroke-width="2"/>
+  <g stroke="#1d271e" stroke-width="1.5">
+    <line x1="282" y1="362" x2="298" y2="362"/>
+    <line x1="282" y1="347" x2="292" y2="347"/>
+    <line x1="282" y1="332" x2="298" y2="332"/>
+    <line x1="282" y1="317" x2="292" y2="317"/>
+    <line x1="282" y1="302" x2="298" y2="302"/>
+    <line x1="282" y1="287" x2="292" y2="287"/>
+    <line x1="282" y1="272" x2="298" y2="272"/>
+    <line x1="282" y1="257" x2="292" y2="257"/>
+    <line x1="282" y1="242" x2="298" y2="242"/>
+    <line x1="282" y1="227" x2="292" y2="227"/>
+  </g>
+  <text x="310" y="366" class="s" style="fill:#c0392b;font-weight:bold">0 mm</text>
+  <text x="310" y="306" class="s" style="fill:#1b5e91;font-weight:bold">20 mm</text>
+
+  <!-- Flèches et explications -->
+  <path class="trait" d="M266,158 L355,122"/>
+  <text class="e" x="364" y="122">1. Haut retourné</text>
+  <text class="s" x="364" y="143">en entonnoir (limite l'évaporation)</text>
+
+  <path class="trait" d="M282,226 L355,204"/>
+  <text class="e" x="364" y="204">2. Règle graduée</text>
+  <text class="s" x="364" y="225">son zéro posé sur le trait rouge</text>
+
+  <path class="trait" d="M250,330 L355,288"/>
+  <text class="e" x="364" y="288">3. Hauteur lue = pluie en mm</text>
+  <text class="s" x="364" y="309">1 mm = 1 L/m² (10 000 L/ha)</text>
+
+  <path class="trait" d="M245,382 L355,368"/>
+  <text class="e" x="364" y="368">4. Eau jusqu'au zéro</text>
+  <text class="s" x="364" y="389">efface les bosses du fond</text>
+
+  <text class="s" x="320" y="458" text-anchor="middle">Installer dans un endroit dégagé, loin des arbres et des toits, calé par des pierres.</text>
+</svg>

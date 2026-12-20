@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Schéma en coupe de l'apport d'engrais localisé au poquet : trou de 5 à 10 cm de profondeur, placé à 5 à 10 cm du pied de maïs et rebouché de terre">
+  <style>
+    .t { font: bold 20px sans-serif; fill: #1d271e; }
+    .e { font: bold 16px sans-serif; fill: #1d271e; }
+    .s { font: 15px sans-serif; fill: #5a6556; }
+    .rouge { font: bold 15px sans-serif; fill: #c0392b; }
+    .vert { font: bold 15px sans-serif; fill: #2f6b3a; }
+    .trait { stroke: #5a6556; stroke-width: 1.6; fill: none; }
+  </style>
+  <rect width="640" height="420" fill="#ffffff"/>
+  <text class="t" x="320" y="34" text-anchor="middle">L'apport localisé au poquet (exemple du maïs)</text>
+
+  <!-- Ciel léger -->
+  <rect x="30" y="55" width="580" height="145" fill="#f7faf5"/>
+  <!-- Sol -->
+  <rect x="30" y="200" width="580" height="170" fill="#b9936c"/>
+  <rect x="30" y="200" width="580" height="22" fill="#8e6c49"/>
+  <line x1="30" y1="200" x2="610" y2="200" stroke="#2f6b3a" stroke-width="3"/>
+
+  <!-- Plant de maïs -->
+  <rect x="202" y="96" width="16" height="104" rx="4" fill="#5b9a3c" stroke="#2f6b3a" stroke-width="2"/>
+  <path d="M204,132 C160,115 130,130 112,154 C142,144 176,144 204,150 Z" fill="#7fb86a" stroke="#2f6b3a" stroke-width="2"/>
+  <path d="M216,122 C262,102 296,118 318,142 C286,134 250,136 216,142 Z" fill="#7fb86a" stroke="#2f6b3a" stroke-width="2"/>
+  <path d="M204,162 C168,154 146,164 134,180 C158,172 184,172 204,175 Z" fill="#7fb86a" stroke="#2f6b3a" stroke-width="2"/>
+  <path d="M216,154 C252,146 276,156 290,174 C264,166 238,166 216,170 Z" fill="#7fb86a" stroke="#2f6b3a" stroke-width="2"/>
+
+  <!-- Racines -->
+  <g stroke="#e8dcc8" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M210,200 C205,235 190,265 170,300"/>
+    <path d="M210,200 C215,240 230,275 245,318"/>
+    <path d="M210,200 C185,225 160,248 138,266"/>
+    <path d="M210,200 C240,226 272,248 304,262"/>
+    <path d="M210,200 C225,250 265,280 315,296"/>
+  </g>
+
+  <!-- Trou rebouché avec engrais -->
+  <path d="M322,200 L330,278 L382,278 L390,200 Z" fill="#9c7751" stroke="#5c4028" stroke-width="2" stroke-dasharray="6,4"/>
+  <!-- Granulés d'engrais -->
+  <g fill="#f4d03f" stroke="#7d6608" stroke-width="1">
+    <circle cx="342" cy="264" r="5"/>
+    <circle cx="354" cy="268" r="5"/>
+    <circle cx="366" cy="263" r="5"/>
+    <circle cx="349" cy="254" r="4.5"/>
+    <circle cx="362" cy="252" r="4.5"/>
+    <circle cx="373" cy="267" r="4.5"/>
+  </g>
+
+  <!-- Cote distance 5-10 cm -->
+  <line x1="218" y1="186" x2="322" y2="186" stroke="#2f6b3a" stroke-width="2.5"/>
+  <line x1="218" y1="178" x2="218" y2="194" stroke="#2f6b3a" stroke-width="2.5"/>
+  <line x1="322" y1="178" x2="322" y2="194" stroke="#2f6b3a" stroke-width="2.5"/>
+  <text class="vert" x="270" y="176" text-anchor="middle">5 à 10 cm</text>
+
+  <!-- Cote profondeur 5-10 cm -->
+  <line x1="406" y1="202" x2="406" y2="278" stroke="#2f6b3a" stroke-width="2.5"/>
+  <line x1="398" y1="202" x2="414" y2="202" stroke="#2f6b3a" stroke-width="2.5"/>
+  <line x1="398" y1="278" x2="414" y2="278" stroke="#2f6b3a" stroke-width="2.5"/>
+  <text class="vert" x="422" y="244">5 à 10 cm</text>
+  <text class="s" x="422" y="263">de profondeur</text>
+
+  <!-- Interdit contre la tige -->
+  <circle cx="192" cy="195" r="14" fill="none" stroke="#c0392b" stroke-width="3"/>
+  <line x1="182" y1="185" x2="202" y2="205" stroke="#c0392b" stroke-width="3"/>
+  <path class="trait" d="M180,198 L108,295" stroke="#c0392b"/>
+  <text class="rouge" x="44" y="318">Jamais contre</text>
+  <text class="rouge" x="44" y="336">la tige ni la graine</text>
+  <text class="s" x="44" y="354">(risque de brûlure)</text>
+
+  <!-- Légende engrais -->
+  <path class="trait" d="M370,272 L438,312"/>
+  <text class="e" x="444" y="318">Dose mesurée</text>
+  <text class="s" x="444" y="338">(ex. bouchon étalonné)</text>
+  <text class="s" x="444" y="356">puis trou refermé</text>
+
+  <text class="s" x="320" y="398" text-anchor="middle">Toujours sur sol humide et champ sarclé — enfouir limite les pertes d'urée.</text>
+</svg>
