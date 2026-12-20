@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="Le test du sel dans une bouteille en verre sèche : mettre du sel sec et un tiers de grains, secouer 2 à 3 minutes, attendre 15 minutes ; si le sel colle au verre, le grain est trop humide ; s'il reste libre, le grain est sec">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .h { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #1d271e; }
+      .s { font-family: sans-serif; font-size: 11px; fill: #4e5c4c; }
+      .ok { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #2f6b3a; }
+      .no { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #8f2d24; }
+    </style>
+    <marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2f6b3a"/>
+    </marker>
+  </defs>
+  <rect width="640" height="290" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" class="t">Vérifier le séchage : le test du sel pas à pas</text>
+
+  <!-- Bouteille 1 : Préparation -->
+  <rect x="74" y="64" width="24" height="14" rx="2" fill="#8b7355"/>
+  <rect x="64" y="78" width="44" height="122" rx="10" fill="#f7fbfe" stroke="#5fa8d3" stroke-width="2.5"/>
+  <!-- Sel sec + 1/3 grains -->
+  <rect x="68" y="158" width="36" height="38" rx="4" fill="#e9c873"/>
+  <circle cx="76" cy="172" r="2.2" fill="#ffffff"/><circle cx="92" cy="178" r="2.2" fill="#ffffff"/><circle cx="84" cy="188" r="2.2" fill="#ffffff"/>
+  <text x="86" y="220" text-anchor="middle" class="h">1. Remplir</text>
+  <text x="86" y="235" text-anchor="middle" class="s">2–3 c. à soupe sel sec</text>
+  <text x="86" y="249" text-anchor="middle" class="s">+ 1/3 de grains</text>
+
+  <!-- Flèche 1 -->
+  <line x1="120" y1="140" x2="176" y2="140" stroke="#2f6b3a" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="148" y="128" text-anchor="middle" class="s">Secouer</text>
+  <text x="148" y="156" text-anchor="middle" class="s">2–3 min</text>
+
+  <!-- Bouteille 2 : Repos -->
+  <rect x="206" y="64" width="24" height="14" rx="2" fill="#8b7355"/>
+  <rect x="196" y="78" width="44" height="122" rx="10" fill="#f7fbfe" stroke="#5fa8d3" stroke-width="2.5"/>
+  <rect x="200" y="158" width="36" height="38" rx="4" fill="#e9c873"/>
+  <text x="218" y="128" text-anchor="middle" class="h" fill="#1e5f91">15 min</text>
+  <text x="218" y="220" text-anchor="middle" class="h">2. Laisser reposer</text>
+  <text x="218" y="235" text-anchor="middle" class="s">Bouteille fermée</text>
+  <text x="218" y="249" text-anchor="middle" class="s">à l'ombre</text>
+
+  <!-- Flèche 2 -->
+  <line x1="252" y1="140" x2="306" y2="140" stroke="#2f6b3a" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- Résultat A : Trop humide -->
+  <rect x="320" y="54" width="136" height="202" rx="10" fill="#fdf1ef" stroke="#c85a4b" stroke-width="1.8"/>
+  <rect x="376" y="68" width="24" height="12" rx="2" fill="#8b7355"/>
+  <rect x="366" y="80" width="44" height="106" rx="10" fill="#ffffff" stroke="#c85a4b" stroke-width="2.2"/>
+  <!-- Grains de sel collés aux parois -->
+  <rect x="370" y="148" width="36" height="34" rx="4" fill="#e9c873"/>
+  <circle cx="371" cy="100" r="3" fill="#d9e4ea" stroke="#8f2d24" stroke-width="0.6"/>
+  <circle cx="405" cy="112" r="3" fill="#d9e4ea" stroke="#8f2d24" stroke-width="0.6"/>
+  <circle cx="372" cy="126" r="3.5" fill="#d9e4ea" stroke="#8f2d24" stroke-width="0.6"/>
+  <circle cx="404" cy="136" r="3" fill="#d9e4ea" stroke="#8f2d24" stroke-width="0.6"/>
+  <text x="388" y="206" text-anchor="middle" class="no">× Sel collé au verre</text>
+  <text x="388" y="222" text-anchor="middle" class="s">Grains trop humides :</text>
+  <text x="388" y="236" text-anchor="middle" class="s">continuer le séchage !</text>
+
+  <!-- Résultat B : Sec / OK -->
+  <rect x="470" y="54" width="136" height="202" rx="10" fill="#eef4eb" stroke="#2f6b3a" stroke-width="1.8"/>
+  <rect x="526" y="68" width="24" height="12" rx="2" fill="#8b7355"/>
+  <rect x="516" y="80" width="44" height="106" rx="10" fill="#ffffff" stroke="#2f6b3a" stroke-width="2.2"/>
+  <!-- Parois propres, sel libre au fond -->
+  <rect x="520" y="148" width="36" height="34" rx="4" fill="#e9c873"/>
+  <circle cx="528" cy="160" r="2.2" fill="#ffffff"/><circle cx="542" cy="170" r="2.2" fill="#ffffff"/><circle cx="534" cy="176" r="2.2" fill="#ffffff"/>
+  <text x="538" y="206" text-anchor="middle" class="ok">✓ Parois propres</text>
+  <text x="538" y="222" text-anchor="middle" class="s">Grains assez secs :</text>
+  <text x="538" y="236" text-anchor="middle" class="s">prêts pour le stockage</text>
+
+  <text x="320" y="278" text-anchor="middle" class="s">Repères d'humidité de conservation : maïs ≈ 13 % • riz paddy ≈ 14 % • niébé ≈ 12 %.</text>
+</svg>

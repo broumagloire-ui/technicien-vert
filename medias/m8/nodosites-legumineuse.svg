@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="Fonctionnement des nodosités d'une légumineuse : les bactéries rhizobiums dans les petites boules racinaires fixent l'azote de l'air grâce au phosphore du sol">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .h { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #1d271e; }
+      .s { font-family: sans-serif; font-size: 11px; fill: #4e5c4c; }
+      .w { font-family: sans-serif; font-size: 11.5px; font-weight: 700; fill: #2f6b3a; }
+    </style>
+    <marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2b84c2"/>
+    </marker>
+  </defs>
+  <rect width="640" height="290" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" class="t">Comment les légumineuses enrichissent le sol (nodosités)</text>
+
+  <!-- Air & Sol -->
+  <rect x="34" y="46" width="320" height="102" rx="8" fill="#f2f7fc"/>
+  <rect x="34" y="148" width="320" height="114" rx="4" fill="#d9be97"/>
+  <line x1="34" y1="148" x2="354" y2="148" stroke="#7d5a32" stroke-width="2"/>
+
+  <!-- Plante légumineuse simplifiée -->
+  <line x1="194" y1="148" x2="194" y2="82" stroke="#2f6b3a" stroke-width="4"/>
+  <ellipse cx="172" cy="96" rx="18" ry="8" transform="rotate(-25 172 96)" fill="#5b9b49"/>
+  <ellipse cx="216" cy="96" rx="18" ry="8" transform="rotate(25 216 96)" fill="#5b9b49"/>
+  <ellipse cx="176" cy="122" rx="16" ry="7" transform="rotate(-15 176 122)" fill="#3c7f41"/>
+  <ellipse cx="212" cy="122" rx="16" ry="7" transform="rotate(15 212 122)" fill="#3c7f41"/>
+
+  <!-- Flèche azote de l'air N2 -->
+  <text x="92" y="72" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#1e5f91">N₂ de l'air</text>
+  <path d="M 92 80 Q 100 132 142 182" fill="none" stroke="#2b84c2" stroke-width="2.5" stroke-dasharray="5,3" marker-end="url(#ar)"/>
+
+  <!-- Racines et nodosités -->
+  <path d="M 194 148 Q 168 186 138 232 M 194 148 L 194 242 M 194 148 Q 222 186 252 232" fill="none" stroke="#6f4d2d" stroke-width="3"/>
+  <circle cx="152" cy="196" r="8" fill="#e87e74" stroke="#8f2d24" stroke-width="1.5"/>
+  <circle cx="194" cy="186" r="9" fill="#e87e74" stroke="#8f2d24" stroke-width="1.5"/>
+  <circle cx="228" cy="202" r="8" fill="#e87e74" stroke="#8f2d24" stroke-width="1.5"/>
+  <circle cx="176" cy="222" r="7" fill="#e87e74" stroke="#8f2d24" stroke-width="1.5"/>
+  <circle cx="216" cy="226" r="7" fill="#e87e74" stroke="#8f2d24" stroke-width="1.5"/>
+
+  <!-- Panneau explicatif à droite -->
+  <rect x="378" y="46" width="234" height="62" rx="8" fill="#fdf1ef" stroke="#c85a4b" stroke-width="1.5"/>
+  <text x="392" y="68" class="h" fill="#8f2d24">Nodosités (roses dedans)</text>
+  <text x="392" y="84" class="s">Les bactéries rhizobiums y transforment</text>
+  <text x="392" y="98" class="s">l'azote de l'air (N₂) en azote assimilable.</text>
+
+  <rect x="378" y="120" width="234" height="64" rx="8" fill="#eef4eb" stroke="#2f6b3a" stroke-width="1.5"/>
+  <text x="392" y="142" class="w">Fertilisation adaptée</text>
+  <text x="392" y="158" class="s">• Pas ou peu d'azote (sinon baisse fixation)</text>
+  <text x="392" y="172" class="s">• Apporter du phosphore (P) et potasse (K)</text>
+
+  <rect x="378" y="196" width="234" height="66" rx="8" fill="#f8f2e8" stroke="#8b7355" stroke-width="1.5"/>
+  <text x="392" y="218" class="h">Double avantage en rotation</text>
+  <text x="392" y="234" class="s">• Laisse des fanes et de l'azote au maïs</text>
+  <text x="392" y="248" class="s">• Piège et réduit le Striga au champ</text>
+
+  <text x="320" y="280" text-anchor="middle" class="s">Pour le soja sur un terrain neuf, inoculer les graines avec du rhizobium adapté avant le semis.</text>
+</svg>

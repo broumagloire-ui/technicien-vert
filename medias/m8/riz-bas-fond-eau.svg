@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="Hauteur de la lame d'eau en riz de bas-fond selon le stade : 2 à 3 cm au repiquage, 3 à 5 cm au tallage, 5 à 10 cm de la panicule à la floraison, puis assèchement 10 à 15 jours avant la récolte">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .h { font-family: sans-serif; font-size: 12px; font-weight: 700; fill: #1d271e; }
+      .s { font-family: sans-serif; font-size: 10.5px; fill: #4e5c4c; }
+      .w { font-family: sans-serif; font-size: 11.5px; font-weight: 700; fill: #1e5f91; }
+    </style>
+  </defs>
+  <rect width="640" height="290" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" class="t">Conduire la lame d'eau du riz de bas-fond selon le stade</text>
+
+  <!-- Sol commun (bas) -->
+  <rect x="44" y="206" width="552" height="24" fill="#9e7442"/>
+  <line x1="44" y1="206" x2="596" y2="206" stroke="#5e4024" stroke-width="2"/>
+
+  <!-- Barres de lame d'eau proportionnelles -->
+  <!-- Stade 1 : Repiquage (2-3 cm) -->
+  <rect x="64" y="182" width="102" height="24" fill="#8ec6eb" stroke="#2b84c2" stroke-width="1.5"/>
+  <text x="115" y="198" text-anchor="middle" class="w">2–3 cm</text>
+  <line x1="115" y1="182" x2="115" y2="146" stroke="#2f6b3a" stroke-width="3"/>
+  <path d="M 115 156 L 103 136 M 115 156 L 127 138" stroke="#5b9b49" stroke-width="2.5"/>
+  <text x="115" y="246" text-anchor="middle" class="h">Repiquage</text>
+  <text x="115" y="260" text-anchor="middle" class="s">20 × 20 cm, 2–3 brins</text>
+
+  <!-- Stade 2 : Tallage (3-5 cm) -->
+  <rect x="192" y="164" width="102" height="42" fill="#8ec6eb" stroke="#2b84c2" stroke-width="1.5"/>
+  <text x="243" y="190" text-anchor="middle" class="w">3–5 cm</text>
+  <path d="M 243 164 L 243 108 M 234 164 L 222 118 M 252 164 L 264 118" stroke="#2f6b3a" stroke-width="3"/>
+  <text x="243" y="246" text-anchor="middle" class="h">Tallage</text>
+  <text x="243" y="260" text-anchor="middle" class="s">1er apport d'urée</text>
+
+  <!-- Stade 3 : Panicule -> Floraison (5-10 cm CRITIQUE) -->
+  <rect x="320" y="124" width="122" height="82" fill="#5fa8d3" stroke="#1e5f91" stroke-width="2"/>
+  <text x="381" y="168" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">5–10 cm</text>
+  <text x="381" y="185" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#e8f4fb">CRITIQUE (eau)</text>
+  <path d="M 381 124 L 381 66 M 370 124 L 358 76 M 392 124 L 404 76" stroke="#2f6b3a" stroke-width="3.2"/>
+  <circle cx="381" cy="64" r="5" fill="#d4b33c"/>
+  <text x="381" y="246" text-anchor="middle" class="h" fill="#1e5f91">Panicule → Floraison</text>
+  <text x="381" y="260" text-anchor="middle" class="s">Ne jamais manquer d'eau</text>
+
+  <!-- Stade 4 : Maturité / Assèchement -->
+  <rect x="468" y="196" width="108" height="10" fill="#e6cfa0" stroke="#b39356" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="522" y="188" text-anchor="middle" class="h" fill="#8b5e2e">Casier à sec</text>
+  <path d="M 522 196 L 522 106 M 511 196 L 499 116 M 533 196 L 545 116" stroke="#b39356" stroke-width="3"/>
+  <path d="M 522 106 Q 542 100 548 126" fill="none" stroke="#c78b2a" stroke-width="4"/>
+  <text x="522" y="246" text-anchor="middle" class="h">Maturité / Récolte</text>
+  <text x="522" y="260" text-anchor="middle" class="s">Assécher 10–15 j avant</text>
+
+  <text x="320" y="280" text-anchor="middle" class="s">Récolter quand 80–85 % des grains sont jaunes • battre sur bâche • sécher jusqu'à ~14 % d'humidité.</text>
+</svg>
