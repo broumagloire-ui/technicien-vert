@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Pyramide de la lutte intégrée : prévention culturale à la base, surveillance et seuil, lutte physique et biologique, et pesticide homologué en dernier recours au sommet">
+  <defs>
+    <style>
+      .t { font-family: sans-serif; font-size: 16px; font-weight: 700; fill: #1d271e; }
+      .w { font-family: sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+      .s { font-family: sans-serif; font-size: 12px; fill: #3c483a; }
+      .h { font-family: sans-serif; font-size: 12.5px; font-weight: 700; fill: #1d271e; }
+    </style>
+  </defs>
+  <rect width="640" height="330" fill="#ffffff"/>
+  <text x="320" y="28" text-anchor="middle" class="t">La pyramide de la lutte intégrée</text>
+
+  <!-- Niveau 4 (Sommet) : Chimique -->
+  <polygon points="210,56 154,114 266,114" fill="#c85a4b"/>
+  <text x="210" y="96" text-anchor="middle" class="w" font-size="11.5">4. Chimique</text>
+  <line x1="252" y1="88" x2="296" y2="88" stroke="#c85a4b" stroke-width="1.5"/>
+  <text x="304" y="84" class="h" fill="#8f2d24">En dernier recours</text>
+  <text x="304" y="100" class="s">Produit homologué, bonne dose, EPI, délai avant récolte</text>
+
+  <!-- Niveau 3 : Physique & Biologique -->
+  <polygon points="150,120 270,120 314,174 106,174" fill="#d48c28"/>
+  <text x="210" y="152" text-anchor="middle" class="w">3. Physique &amp; bio</text>
+  <line x1="296" y1="148" x2="330" y2="148" stroke="#d48c28" stroke-width="1.5"/>
+  <text x="338" y="144" class="h" fill="#9a6114">Interventions ciblées</text>
+  <text x="338" y="160" class="s">Ramassage, pièges, filets, auxiliaires, biopesticides</text>
+
+  <!-- Niveau 2 : Surveillance & Seuil -->
+  <polygon points="102,180 318,180 356,234 64,234" fill="#4f8b43"/>
+  <text x="210" y="212" text-anchor="middle" class="w">2. Surveillance &amp; seuil</text>
+  <line x1="340" y1="208" x2="370" y2="208" stroke="#4f8b43" stroke-width="1.5"/>
+  <text x="378" y="204" class="h" fill="#2f6b3a">Observer avant d'agir</text>
+  <text x="378" y="220" class="s">Visites hebdomadaires, comptage, seuil d'intervention</text>
+
+  <!-- Niveau 1 (Base) : Prévention -->
+  <polygon points="60,240 360,240 398,294 22,294" fill="#2f6b3a"/>
+  <text x="210" y="272" text-anchor="middle" class="w">1. Prévention (base)</text>
+  <line x1="382" y1="268" x2="404" y2="268" stroke="#2f6b3a" stroke-width="1.5"/>
+  <text x="412" y="264" class="h" fill="#1d4425">Priorité permanente</text>
+  <text x="412" y="280" class="s">Variétés résistantes, rotation,</text>
+  <text x="412" y="294" class="s">semences saines, hygiène</text>
+
+  <text x="320" y="318" text-anchor="middle" class="s">On commence toujours par la base : moins cher, plus durable et plus sûr.</text>
+</svg>
