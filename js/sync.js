@@ -22,7 +22,7 @@ const MESSAGES = {
   limite: "GitHub demande de patienter un peu avant la prochaine synchronisation. Réessaie dans quelques minutes.",
   reseau: "Impossible de joindre GitHub pour l'instant. Vérifie ta connexion et réessaie.",
   'hors-ligne': 'Tu es hors ligne. Connecte-toi à internet pour cette étape.',
-  'donnees-invalides': 'Un fichier de ton espace privé est abîmé. Signale-le à Claude lors de votre prochaine séance.',
+  'donnees-invalides': 'Un fichier de ton espace privé est abîmé. Signale-le à Gemini lors de votre prochaine séance.',
 };
 
 export function messageErreur(e) {

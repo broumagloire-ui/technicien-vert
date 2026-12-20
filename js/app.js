@@ -4,7 +4,7 @@ import { SourceGitHub, SourceLocale, synchroniser, verifierConnexion, messageErr
 import { etatVide, fusionner, meilleureTentative, quizValide, SEUIL, listeLecons } from './etat.js';
 import { aujourdhui, ajouterJours, noter, construireSession, fichesDebloquees, prochaineRevision } from './revision.js';
 
-const VERSION_APP = '1.0.4';
+const VERSION_APP = '1.0.5';
 const DEPOT_PAR_DEFAUT = 'technicien-vert-donnees';
 const zone = document.getElementById('vue');
 
@@ -209,7 +209,7 @@ function lancerSynchro({ silencieux = false } = {}) {
       const nouvellesReponses = Object.keys(app.reponses).filter((id) => !avantReponses.has(id) && app.etat.questions[id]).length;
       const messages = [];
       if (nouvellesLecons) messages.push(`${pl(nouvellesLecons, 'nouvelle leçon', 'nouvelles leçons')} disponible${nouvellesLecons > 1 ? 's' : ''}`);
-      if (nouvellesReponses) messages.push(`Claude a répondu à ${pl(nouvellesReponses, 'question')}`);
+      if (nouvellesReponses) messages.push(`Gemini a répondu à ${pl(nouvellesReponses, 'question')}`);
       if (messages.length) toast(messages.join(' · ') + ' !');
       else if (!silencieux) toast('Synchronisation réussie : tout est à jour.');
       if (VUES_PASSIVES.has(route().nom)) afficher({ garderDefilement: true });
@@ -601,7 +601,7 @@ function carteEtape(e) {
   }
   if (e.type === 'fin') {
     return `<div class="carte carte-etape"><p class="surtitre">Bravo</p><p class="titre">Tu as terminé toutes les leçons disponibles</p>
-      <p class="aide">La suite arrivera après ta prochaine séance avec Claude. En attendant, entraîne-toi sur tes fiches.</p></div>`;
+      <p class="aide">La suite arrivera après ta prochaine séance avec Gemini. En attendant, entraîne-toi sur tes fiches.</p></div>`;
   }
   const { lecon: meta, module } = e.item;
   const lec = app.lecons[meta.id];
@@ -647,7 +647,7 @@ function vueAccueil() {
     ${
       nonVues
         ? `<a class="carte ligne-action nouveaute" href="#/questions"><span class="icone-ronde">${I.bulle}</span>
-      <span class="texte-action"><strong>Claude a répondu à ${pl(nonVues, 'question')}</strong><small>Touche pour lire ${nonVues > 1 ? 'les réponses' : 'la réponse'}</small></span>${I.droite}</a>`
+      <span class="texte-action"><strong>Gemini a répondu à ${pl(nonVues, 'question')}</strong><small>Touche pour lire ${nonVues > 1 ? 'les réponses' : 'la réponse'}</small></span>${I.droite}</a>`
         : ''
     }
     <section class="carte"><h2>Ta progression</h2><div class="stats">
@@ -863,11 +863,11 @@ function carteCorrection(lec, q, i, choisi) {
     <p class="etat-reponse">${juste ? `${I.coche} Juste` : `${I.croix} Faux`} · question ${i + 1}</p>
     <h3>${fmt(q.question)}</h3>${reponses}
     <div class="explication">${fmt(q.explication)}</div>
-    <button class="bouton discret" data-action="demander" data-lecon="${esc(lec.id)}" data-q="${esc(q.id)}" data-choisi="${choisi ?? ''}">${I.bulle} ${dejaPosee ? 'Poser une autre question à Claude' : 'Demander à Claude'}</button>
+    <button class="bouton discret" data-action="demander" data-lecon="${esc(lec.id)}" data-q="${esc(q.id)}" data-choisi="${choisi ?? ''}">${I.bulle} ${dejaPosee ? 'Poser une autre question à Gemini' : 'Demander à Gemini'}</button>
   </article>`;
 }
 
-// ---------- Questions à Claude ----------
+// ---------- Questions à Gemini ----------
 function ouvrirQuestion({ lecon, q, choisi, section } = {}) {
   const dlg = document.getElementById('dialogue-question');
   const form = dlg.querySelector('form');
@@ -915,7 +915,7 @@ async function enregistrerQuestion(form) {
   };
   marquerActivite();
   await sauver();
-  toast('Question enregistrée. Claude y répondra lors de votre prochaine séance.');
+  toast('Question enregistrée. Gemini y répondra automatiquement après la synchronisation.');
   if (route().nom === 'questions' || route().nom === 'resultat') afficher({ garderDefilement: true });
 }
 
@@ -923,8 +923,8 @@ function vueQuestions() {
   const liste = Object.entries(app.etat.questions)
     .map(([id, q]) => ({ id, ...q }))
     .sort((a, b) => String(b.date).localeCompare(String(a.date)));
-  return `<h1>Questions à Claude</h1>
-    <p class="sous-titre">Tes questions partent à chaque synchronisation. Claude y répond lors de vos séances, et la réponse arrive ici.</p>
+  return `<h1>Questions à Gemini</h1>
+    <p class="sous-titre">Tes questions partent à chaque synchronisation. Gemini y répond automatiquement, et la réponse arrive ici.</p>
     <button class="bouton primaire large" data-action="question-libre">${I.bulle} Poser une question</button>
     <div style="height:14px"></div>
     ${liste.length ? liste.map(carteQuestion).join('') : vide("Tu n'as pas encore posé de question.")}`;
@@ -932,12 +932,12 @@ function vueQuestions() {
 
 function carteQuestion(q) {
   const r = app.reponses[q.id];
-  const etiquette = r ? (q.reponseVue ? '' : '<span class="tag nouveau">Nouveau</span>') : '<span class="tag">En attente de Claude</span>';
+  const etiquette = r ? (q.reponseVue ? '' : '<span class="tag nouveau">Nouveau</span>') : '<span class="tag">En attente de Gemini</span>';
   return `<article class="carte">
     <p class="meta">${esc(dateCourte(q.date))} ${etiquette}</p>
     <p><strong>${esc(q.texte)}</strong></p>
     ${q.contexte ? `<p class="contexte">${esc(q.contexte)}</p>` : ''}
-    ${r ? `<div class="reponse-claude"><p class="meta">Réponse de Claude${r.date ? ' · ' + esc(dateCourte(r.date)) : ''}</p>${paragraphes(r.texte)}</div>` : ''}
+    ${r ? `<div class="reponse-claude"><p class="meta">Réponse de Gemini${r.date ? ' · ' + esc(dateCourte(r.date)) : ''}</p>${paragraphes(r.texte)}</div>` : ''}
   </article>`;
 }
 
@@ -1089,7 +1089,7 @@ function vueReglages() {
       <select id="choix-taille" data-reglage="taille"><option value="normal">Normale</option><option value="grand" ${pref('taille') === 'grand' ? 'selected' : ''}>Grande</option></select>
     </section>
     <section class="carte"><h2>À propos</h2>
-      <p class="aide">Technicien Vert ${VERSION_APP}. Leçons rédigées par Claude pour ta formation. Pour les doses de produits et les règles officielles, vérifie toujours auprès des services agricoles de Côte d'Ivoire.</p>
+      <p class="aide">Technicien Vert ${VERSION_APP}. Formation en agriculture tropicale suivie avec Gemini. Pour les doses de produits et les règles officielles, vérifie toujours auprès des services agricoles compétents de ta zone.</p>
       <button class="bouton danger large" data-action="effacer-tout">Effacer les données de cet appareil</button>
     </section>`;
 }
